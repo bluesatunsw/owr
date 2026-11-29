@@ -1737,7 +1737,7 @@
 		)
 		(uuid "02a52686-e2f5-4caf-8468-80e97cb86abe")
 	)
-	(hierarchical_label "CH2_SenseV"
+	(hierarchical_label "CH2_CurrentSense"
 		(shape input)
 		(at 107.95 95.25 0)
 		(effects
@@ -1803,7 +1803,7 @@
 		)
 		(uuid "6b5b3017-4148-4b1b-a750-5f9701fe9304")
 	)
-	(hierarchical_label "CH4_SenseV"
+	(hierarchical_label "CH4_CurrentSense"
 		(shape input)
 		(at 107.95 121.92 0)
 		(effects
@@ -1825,7 +1825,7 @@
 		)
 		(uuid "829fc45d-9681-4c03-beb6-1681c79252ba")
 	)
-	(hierarchical_label "CH3_SenseV"
+	(hierarchical_label "CH3_CurrentSense"
 		(shape input)
 		(at 107.95 109.22 0)
 		(effects
@@ -1836,7 +1836,7 @@
 		)
 		(uuid "8a1ef7c6-ce69-461e-a216-b12fdcc367cb")
 	)
-	(hierarchical_label "CH1_SenseV"
+	(hierarchical_label "CH1_CurrentSense"
 		(shape input)
 		(at 107.95 81.28 0)
 		(effects
@@ -2944,16 +2944,6 @@
 				(justify left top)
 			)
 		)
-		(pin "SenseV" input
-			(at 106.68 109.22 0)
-			(uuid "73f031a8-97fa-44d4-91aa-47ba2dbd8b68")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "~{EN}" input
 			(at 80.01 109.22 180)
 			(uuid "1d9b96a2-93da-4938-a757-9904598c4937")
@@ -2972,6 +2962,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "CurrentSense" input
+			(at 106.68 109.22 0)
+			(uuid "f9ea9413-5ccb-4460-8098-70979ade2f22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -3020,16 +3020,6 @@
 				(justify left top)
 			)
 		)
-		(pin "SenseV" input
-			(at 106.68 81.28 0)
-			(uuid "d85c36ac-b7d1-4d65-a4e3-9a939d1ba1a5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "~{EN}" input
 			(at 80.01 81.28 180)
 			(uuid "675899bc-f8d5-4824-9871-8f665c7646f5")
@@ -3048,6 +3038,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "CurrentSense" input
+			(at 106.68 81.28 0)
+			(uuid "4f4a109a-2929-4df5-8b99-b2d360ed4314")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -3096,16 +3096,6 @@
 				(justify left top)
 			)
 		)
-		(pin "SenseV" input
-			(at 106.68 95.25 0)
-			(uuid "731bd52c-4f41-49ac-9eec-e6ac33fa8072")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "~{EN}" input
 			(at 80.01 95.25 180)
 			(uuid "6e9761e7-774b-4280-abf5-a2a0cebc9a95")
@@ -3124,6 +3114,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "CurrentSense" input
+			(at 106.68 95.25 0)
+			(uuid "e295a89d-28fb-4314-aeed-71de29628c0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -3172,16 +3172,6 @@
 				(justify left top)
 			)
 		)
-		(pin "SenseV" input
-			(at 106.68 121.92 0)
-			(uuid "bb032fef-276f-4b79-a90d-46d13b5bfcd4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "~{EN}" input
 			(at 80.01 121.92 180)
 			(uuid "d19b630f-91e0-4cd1-aa6c-1ebd1c95230f")
@@ -3200,6 +3190,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "CurrentSense" input
+			(at 106.68 121.92 0)
+			(uuid "f356c6ae-5019-4abe-9684-6a5f2f04cc09")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

@@ -1320,6 +1320,16 @@
 		)
 		(uuid "dfdc3342-6f67-46af-95ac-3bbdc1be6cdf")
 	)
+	(label "PHS_{MID}"
+		(at 165.1 101.6 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "75de954f-b06e-44a8-8126-701fd9cfee52")
+	)
 	(hierarchical_label "HSENS"
 		(shape passive)
 		(at 127 121.92 180)

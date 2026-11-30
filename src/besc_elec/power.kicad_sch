@@ -5247,7 +5247,7 @@
 				)
 			)
 		)
-		(property "Value" "47u"
+		(property "Value" "15u"
 			(at 168.91 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5257,7 +5257,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0630"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FNR5040S"
 			(at 168.91 114.3 0)
 			(hide yes)
 			(show_name no)

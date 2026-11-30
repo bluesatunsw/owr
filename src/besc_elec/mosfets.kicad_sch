@@ -1484,7 +1484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09c786d1-6221-415b-b63f-118792a84624")
-		(property "Reference" "C302"
+		(property "Reference" "C301"
 			(at 143.891 86.868 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1548,15 +1548,15 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
-					(reference "C302")
+					(reference "C301")
 					(unit 1)
 				)
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/395e1093-67ec-4614-b25c-b37e14ae8318"
-					(reference "C402")
+					(reference "C401")
 					(unit 1)
 				)
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/43e157cb-6b50-47c8-9e44-0b1971389d5f"
-					(reference "C502")
+					(reference "C501")
 					(unit 1)
 				)
 			)
@@ -1932,7 +1932,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81ca12a5-3cd4-4270-b866-11ead191580a")
-		(property "Reference" "R304"
+		(property "Reference" "R303"
 			(at 164.211 109.22 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1995,15 +1995,15 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
-					(reference "R304")
+					(reference "R303")
 					(unit 1)
 				)
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/395e1093-67ec-4614-b25c-b37e14ae8318"
-					(reference "R404")
+					(reference "R403")
 					(unit 1)
 				)
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/43e157cb-6b50-47c8-9e44-0b1971389d5f"
-					(reference "R504")
+					(reference "R503")
 					(unit 1)
 				)
 			)
@@ -2191,7 +2191,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8a00a87-2793-4a68-a2e0-58b5fe9bd85e")
-		(property "Reference" "C301"
+		(property "Reference" "C302"
 			(at 150.241 99.568 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -2255,15 +2255,15 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
-					(reference "C301")
+					(reference "C302")
 					(unit 1)
 				)
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/395e1093-67ec-4614-b25c-b37e14ae8318"
-					(reference "C401")
+					(reference "C402")
 					(unit 1)
 				)
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/43e157cb-6b50-47c8-9e44-0b1971389d5f"
-					(reference "C501")
+					(reference "C502")
 					(unit 1)
 				)
 			)

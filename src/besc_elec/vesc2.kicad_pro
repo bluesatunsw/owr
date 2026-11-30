@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.3,
+          "min_clearance": 0.1,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
@@ -94,14 +94,6 @@
           ""
         ],
         [
-          "copper_edge_clearance|56130000|101310000|f394de68-1254-4298-9c74-8d194d6bc22f|dc41dbf3-dc30-40b4-8862-ec802b13a08b",
-          ""
-        ],
-        [
-          "copper_edge_clearance|56130000|102270000|f394de68-1254-4298-9c74-8d194d6bc22f|9eb1fa60-b710-485a-be6c-4cec0959e9f0",
-          ""
-        ],
-        [
           "copper_edge_clearance|65700000|111750000|803ec0df-c05d-4a87-be5a-a0e78d04dc4e|2c4d1cb2-38ed-462d-a0bb-2f85b88ed76c",
           ""
         ],
@@ -110,7 +102,15 @@
           ""
         ],
         [
+          "starved_thermal|57862727|91950000|f8f37209-2462-43ac-946c-d3cc1ab87a07|2329d828-5301-4890-b48a-5c051070fe80|B.Cu",
+          ""
+        ],
+        [
           "starved_thermal|58500000|84392498|f8f37209-2462-43ac-946c-d3cc1ab87a07|bf45ba52-2a0a-4381-8dd1-b97470126822|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|63125000|99875000|f8f37209-2462-43ac-946c-d3cc1ab87a07|a3c69f81-419a-4196-965e-004543c28dc5|B.Cu",
           ""
         ],
         [
@@ -122,15 +122,11 @@
           ""
         ],
         [
-          "starved_thermal|74970000|91405069|f8f37209-2462-43ac-946c-d3cc1ab87a07|ef59c363-b6fc-46ca-ab62-5a1c39572b5b|B.Cu",
+          "starved_thermal|74400000|78975000|f8f37209-2462-43ac-946c-d3cc1ab87a07|ee60c133-c903-4d78-9c26-4da3b856342d|B.Cu",
           ""
         ],
         [
           "starved_thermal|75600000|76275000|f8f37209-2462-43ac-946c-d3cc1ab87a07|814d94eb-21aa-43e7-8937-859da133d11d|B.Cu",
-          ""
-        ],
-        [
-          "starved_thermal|83895000|88980069|f8f37209-2462-43ac-946c-d3cc1ab87a07|1a037fb4-a5d3-48d3-8351-4728a6d5c8e0|B.Cu",
           ""
         ],
         [
@@ -221,7 +217,7 @@
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.095,
-        "min_via_annular_width": 0.125,
+        "min_via_annular_width": 0.075,
         "min_via_diameter": 0.2,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
@@ -793,7 +789,7 @@
         "uuid": "2059a583-03d9-42e7-b042-844898d8f177"
       }
     ],
-    "used_designators": "#FLG101-105,#FLG202,#FLG204-205,#FLG601-604,#PWR1-23,#PWR101-173,#PWR201-219,#PWR223,#PWR225-238,#PWR301-306,#PWR401-405,#PWR501-505,#PWR601-619,C1-11,C101-124,C126-139,C201-207,C210,C214-217,C219-220,C222,C224-225,C227,C230-233,C250,C301-302,C401-402,C501-502,C601-611,D1-2,D101-108,D202,D220-221,D230,D601-603,F1,F101,H5,H101-104,IC1,J1,J101-105,J601,L1,L101-102,L202,L221,L230,L250,L601-602,NT301,NT401,NT501,Q301-302,Q401-402,Q501-502,R1-8,R101-120,R122,R201-206,R208-213,R220-222,R230-232,R301-304,R308-310,R401-404,R501-504,R510-512,R601-603,TH101,U1-3,U101-105,U201,U220,U230,U601-602,Y1,Y101",
+    "used_designators": "#FLG101-105,#FLG202,#FLG204-205,#FLG601-604,#PWR1-23,#PWR101-173,#PWR201-219,#PWR223,#PWR225-238,#PWR301-306,#PWR401-405,#PWR501-505,#PWR601-619,C1-11,C101-139,C201-207,C210,C214-217,C219-220,C222,C224-225,C227,C230-233,C250,C301-302,C401-402,C501-502,C601-611,D1-2,D101-108,D202,D220-221,D230,D601-603,F1,F101,H5,H101-104,IC1,J1,J101-105,J601,L1,L101-102,L202,L221,L230,L250,L601-602,NT301,NT401,NT501,Q301-302,Q401-402,Q501-502,R1-8,R101-120,R122,R201-206,R208-213,R220-222,R230-232,R301-304,R308-310,R401-404,R501-504,R510-512,R601-603,TH101-103,U1-3,U101-105,U201,U220,U230,U601-602,Y1,Y101",
     "variants": []
   },
   "sheets": [

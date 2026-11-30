@@ -3538,7 +3538,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ad212c0-ba95-4453-87ca-9686f0c6a765")
-		(property "Reference" "C207"
+		(property "Reference" "C206"
 			(at 167.386 113.792 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3602,7 +3602,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "C207")
+					(reference "C206")
 					(unit 1)
 				)
 			)
@@ -4004,7 +4004,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4134c19-44be-4045-b587-6b7a090c93ca")
-		(property "Reference" "C206"
+		(property "Reference" "C207"
 			(at 172.212 85.471 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4068,7 +4068,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "C206")
+					(reference "C207")
 					(unit 1)
 				)
 			)

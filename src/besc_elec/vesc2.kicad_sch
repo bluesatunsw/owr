@@ -4186,1871 +4186,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "STM32G474_VESC_1"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U101"
-				(at 1.27 52.324 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "STM32G474_VESC"
-				(at 1.27 49.784 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Bluesat:LQFP-64-0.5"
-				(at 10.414 -57.15 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g474rb.pdf"
-				(at 0 -62.738 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 128-512KB flash, 128KB RAM, 170 MHz, 1.71-3.6V, 52 GPIO, LQFP64"
-				(at 4.572 -59.944 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Arm Cortex-M4 STM32G4 STM32G4x4"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LQFP*10x10mm*P0.5mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "STM32G474_VESC_1_1_1"
-				(rectangle
-					(start -13.97 48.26)
-					(end 16.51 -50.8)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 1.27 0)
-					(length 2.54)
-					(name "PC13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "RTC_OUT1" bidirectional line)
-					(alternate "RTC_TAMP1" bidirectional line)
-					(alternate "RTC_TS" bidirectional line)
-					(alternate "SYS_WKUP2" bidirectional line)
-					(alternate "TIM1_BKIN" bidirectional line)
-					(alternate "TIM1_CH1N" bidirectional line)
-					(alternate "TIM8_CH4N" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -1.27 0)
-					(length 2.54)
-					(name "PC14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "RCC_OSC32_IN" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -3.81 0)
-					(length 2.54)
-					(name "PC15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_EXTI15" bidirectional line)
-					(alternate "ADC2_EXTI15" bidirectional line)
-					(alternate "RCC_OSC32_OUT" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 39.37 0)
-					(length 2.54)
-					(name "PF0_OSC_IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN10" bidirectional line)
-					(alternate "I2C2_SDA" bidirectional line)
-					(alternate "I2S2_WS" bidirectional line)
-					(alternate "RCC_OSC_IN" bidirectional line)
-					(alternate "SPI2_NSS" bidirectional line)
-					(alternate "TIM1_CH3N" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 36.83 0)
-					(length 2.54)
-					(name "PF1_OSC_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC2_IN10" bidirectional line)
-					(alternate "COMP3_INM" bidirectional line)
-					(alternate "I2S2_CK" bidirectional line)
-					(alternate "RCC_OSC_OUT" bidirectional line)
-					(alternate "SPI2_SCK" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -25.4 0)
-					(length 2.54)
-					(name "PG10_NRST"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "DAC1_EXTI10" bidirectional line)
-					(alternate "DAC2_EXTI10" bidirectional line)
-					(alternate "DAC3_EXTI10" bidirectional line)
-					(alternate "DAC4_EXTI10" bidirectional line)
-					(alternate "RCC_MCO" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 41.91 180)
-					(length 2.54)
-					(name "PC0_SENS_B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN6" bidirectional line)
-					(alternate "ADC2_IN6" bidirectional line)
-					(alternate "COMP3_INM" bidirectional line)
-					(alternate "LPTIM1_IN1" bidirectional line)
-					(alternate "LPUART1_RX" bidirectional line)
-					(alternate "TIM1_CH1" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 7.62 180)
-					(length 2.54)
-					(name "PC1_PHS_B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN7" bidirectional line)
-					(alternate "ADC2_IN7" bidirectional line)
-					(alternate "COMP3_INP" bidirectional line)
-					(alternate "LPTIM1_OUT" bidirectional line)
-					(alternate "LPUART1_TX" bidirectional line)
-					(alternate "QUADSPI1_BK2_IO0" bidirectional line)
-					(alternate "SAI1_SD_A" bidirectional line)
-					(alternate "TIM1_CH2" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 44.45 0)
-					(length 2.54)
-					(name "PC2_VSENS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN8" bidirectional line)
-					(alternate "ADC2_IN8" bidirectional line)
-					(alternate "ADC3_EXTI2" bidirectional line)
-					(alternate "ADC4_EXTI2" bidirectional line)
-					(alternate "ADC5_EXTI2" bidirectional line)
-					(alternate "COMP3_OUT" bidirectional line)
-					(alternate "LPTIM1_IN2" bidirectional line)
-					(alternate "QUADSPI1_BK2_IO1" bidirectional line)
-					(alternate "TIM1_CH3" bidirectional line)
-					(alternate "TIM20_CH2" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 31.75 0)
-					(length 2.54)
-					(name "PC3_TEMP_BRD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN9" bidirectional line)
-					(alternate "ADC2_IN9" bidirectional line)
-					(alternate "ADC3_EXTI3" bidirectional line)
-					(alternate "ADC4_EXTI3" bidirectional line)
-					(alternate "ADC5_EXTI3" bidirectional line)
-					(alternate "LPTIM1_ETR" bidirectional line)
-					(alternate "OPAMP5_VINP" bidirectional line)
-					(alternate "OPAMP5_VINP_SEC" bidirectional line)
-					(alternate "QUADSPI1_BK2_IO2" bidirectional line)
-					(alternate "SAI1_D1" bidirectional line)
-					(alternate "SAI1_SD_A" bidirectional line)
-					(alternate "TIM1_BKIN2" bidirectional line)
-					(alternate "TIM1_CH4" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 26.67 0)
-					(length 2.54)
-					(name "PA0_HALL_W"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN1" bidirectional line)
-					(alternate "ADC2_IN1" bidirectional line)
-					(alternate "COMP1_INM" bidirectional line)
-					(alternate "COMP1_OUT" bidirectional line)
-					(alternate "COMP3_INP" bidirectional line)
-					(alternate "RTC_TAMP2" bidirectional line)
-					(alternate "SYS_WKUP1" bidirectional line)
-					(alternate "TIM2_CH1" bidirectional line)
-					(alternate "TIM2_ETR" bidirectional line)
-					(alternate "TIM5_CH1" bidirectional line)
-					(alternate "TIM8_BKIN" bidirectional line)
-					(alternate "TIM8_ETR" bidirectional line)
-					(alternate "USART2_CTS" bidirectional line)
-					(alternate "USART2_NSS" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 24.13 0)
-					(length 2.54)
-					(name "PA1_HALL_V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN2" bidirectional line)
-					(alternate "ADC2_IN2" bidirectional line)
-					(alternate "COMP1_INP" bidirectional line)
-					(alternate "OPAMP1_VINP" bidirectional line)
-					(alternate "OPAMP1_VINP_SEC" bidirectional line)
-					(alternate "OPAMP3_VINP" bidirectional line)
-					(alternate "OPAMP3_VINP_SEC" bidirectional line)
-					(alternate "OPAMP6_VINM" bidirectional line)
-					(alternate "OPAMP6_VINM0" bidirectional line)
-					(alternate "OPAMP6_VINM_SEC" bidirectional line)
-					(alternate "RTC_REFIN" bidirectional line)
-					(alternate "TIM15_CH1N" bidirectional line)
-					(alternate "TIM2_CH2" bidirectional line)
-					(alternate "TIM5_CH2" bidirectional line)
-					(alternate "USART2_DE" bidirectional line)
-					(alternate "USART2_RTS" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 21.59 0)
-					(length 2.54)
-					(name "PA2_HALL_U"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN3" bidirectional line)
-					(alternate "ADC3_EXTI2" bidirectional line)
-					(alternate "ADC4_EXTI2" bidirectional line)
-					(alternate "ADC5_EXTI2" bidirectional line)
-					(alternate "COMP2_INM" bidirectional line)
-					(alternate "COMP2_OUT" bidirectional line)
-					(alternate "LPUART1_TX" bidirectional line)
-					(alternate "OPAMP1_VOUT" bidirectional line)
-					(alternate "QUADSPI1_BK1_NCS" bidirectional line)
-					(alternate "RCC_LSCO" bidirectional line)
-					(alternate "SYS_WKUP4" bidirectional line)
-					(alternate "TIM15_CH1" bidirectional line)
-					(alternate "TIM2_CH3" bidirectional line)
-					(alternate "TIM5_CH3" bidirectional line)
-					(alternate "UCPD1_FRSTX1" bidirectional line)
-					(alternate "UCPD1_FRSTX2" bidirectional line)
-					(alternate "USART2_TX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -25.4 180)
-					(length 2.54)
-					(name "PA3_QSPI_CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN4" bidirectional line)
-					(alternate "ADC3_EXTI3" bidirectional line)
-					(alternate "ADC4_EXTI3" bidirectional line)
-					(alternate "ADC5_EXTI3" bidirectional line)
-					(alternate "COMP2_INP" bidirectional line)
-					(alternate "LPUART1_RX" bidirectional line)
-					(alternate "OPAMP1_VINM" bidirectional line)
-					(alternate "OPAMP1_VINM0" bidirectional line)
-					(alternate "OPAMP1_VINM_SEC" bidirectional line)
-					(alternate "OPAMP1_VINP" bidirectional line)
-					(alternate "OPAMP1_VINP_SEC" bidirectional line)
-					(alternate "OPAMP5_VINM" bidirectional line)
-					(alternate "OPAMP5_VINM1" bidirectional line)
-					(alternate "OPAMP5_VINM_SEC" bidirectional line)
-					(alternate "QUADSPI1_CLK" bidirectional line)
-					(alternate "SAI1_CK1" bidirectional line)
-					(alternate "SAI1_MCLK_A" bidirectional line)
-					(alternate "TIM15_CH2" bidirectional line)
-					(alternate "TIM2_CH4" bidirectional line)
-					(alternate "TIM5_CH4" bidirectional line)
-					(alternate "USART2_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 30.48 180)
-					(length 2.54)
-					(name "PA4_DRV_CAL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC2_IN17" bidirectional line)
-					(alternate "COMP1_INM" bidirectional line)
-					(alternate "DAC1_OUT1" bidirectional line)
-					(alternate "I2S3_WS" bidirectional line)
-					(alternate "SAI1_FS_B" bidirectional line)
-					(alternate "SPI1_NSS" bidirectional line)
-					(alternate "SPI3_NSS" bidirectional line)
-					(alternate "TIM3_CH2" bidirectional line)
-					(alternate "USART2_CK" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 19.05 0)
-					(length 2.54)
-					(name "PA5_TEMP_MOT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC2_IN13" bidirectional line)
-					(alternate "COMP2_INM" bidirectional line)
-					(alternate "DAC1_OUT2" bidirectional line)
-					(alternate "OPAMP2_VINM" bidirectional line)
-					(alternate "OPAMP2_VINM0" bidirectional line)
-					(alternate "OPAMP2_VINM_SEC" bidirectional line)
-					(alternate "SPI1_SCK" bidirectional line)
-					(alternate "TIM2_CH1" bidirectional line)
-					(alternate "TIM2_ETR" bidirectional line)
-					(alternate "UCPD1_FRSTX1" bidirectional line)
-					(alternate "UCPD1_FRSTX2" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -15.24 180)
-					(length 2.54)
-					(name "PA6_QSPI_IO3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC2_IN3" bidirectional line)
-					(alternate "COMP1_OUT" bidirectional line)
-					(alternate "DAC2_OUT1" bidirectional line)
-					(alternate "LPUART1_CTS" bidirectional line)
-					(alternate "OPAMP2_VOUT" bidirectional line)
-					(alternate "QUADSPI1_BK1_IO3" bidirectional line)
-					(alternate "SPI1_MISO" bidirectional line)
-					(alternate "TIM16_CH1" bidirectional line)
-					(alternate "TIM1_BKIN" bidirectional line)
-					(alternate "TIM3_CH1" bidirectional line)
-					(alternate "TIM8_BKIN" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -17.78 180)
-					(length 2.54)
-					(name "PA7_QSPI_IO2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC2_IN4" bidirectional line)
-					(alternate "COMP2_INP" bidirectional line)
-					(alternate "COMP2_OUT" bidirectional line)
-					(alternate "OPAMP1_VINP" bidirectional line)
-					(alternate "OPAMP1_VINP_SEC" bidirectional line)
-					(alternate "OPAMP2_VINP" bidirectional line)
-					(alternate "OPAMP2_VINP_SEC" bidirectional line)
-					(alternate "QUADSPI1_BK1_IO2" bidirectional line)
-					(alternate "SPI1_MOSI" bidirectional line)
-					(alternate "TIM17_CH1" bidirectional line)
-					(alternate "TIM1_CH1N" bidirectional line)
-					(alternate "TIM3_CH2" bidirectional line)
-					(alternate "TIM8_CH1N" bidirectional line)
-					(alternate "UCPD1_FRSTX1" bidirectional line)
-					(alternate "UCPD1_FRSTX2" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -48.26 0)
-					(length 2.54)
-					(name "PC4_ARGB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC2_IN5" bidirectional line)
-					(alternate "I2C2_SCL" bidirectional line)
-					(alternate "QUADSPI1_BK2_IO3" bidirectional line)
-					(alternate "TIM1_ETR" bidirectional line)
-					(alternate "USART1_TX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 3.81 0)
-					(length 2.54)
-					(name "PC5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "23"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC2_IN11" bidirectional line)
-					(alternate "HRTIM1_EEV10" bidirectional line)
-					(alternate "OPAMP1_VINM" bidirectional line)
-					(alternate "OPAMP1_VINM1" bidirectional line)
-					(alternate "OPAMP1_VINM_SEC" bidirectional line)
-					(alternate "OPAMP2_VINM" bidirectional line)
-					(alternate "OPAMP2_VINM1" bidirectional line)
-					(alternate "OPAMP2_VINM_SEC" bidirectional line)
-					(alternate "SAI1_D3" bidirectional line)
-					(alternate "SYS_WKUP5" bidirectional line)
-					(alternate "TIM15_BKIN" bidirectional line)
-					(alternate "TIM1_CH4N" bidirectional line)
-					(alternate "USART1_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -20.32 180)
-					(length 2.54)
-					(name "PB0_QSPI_IO1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN15" bidirectional line)
-					(alternate "ADC3_IN12" bidirectional line)
-					(alternate "COMP4_INP" bidirectional line)
-					(alternate "HRTIM1_FLT5" bidirectional line)
-					(alternate "OPAMP2_VINP" bidirectional line)
-					(alternate "OPAMP2_VINP_SEC" bidirectional line)
-					(alternate "OPAMP3_VINP" bidirectional line)
-					(alternate "OPAMP3_VINP_SEC" bidirectional line)
-					(alternate "QUADSPI1_BK1_IO1" bidirectional line)
-					(alternate "TIM1_CH2N" bidirectional line)
-					(alternate "TIM3_CH3" bidirectional line)
-					(alternate "TIM8_CH2N" bidirectional line)
-					(alternate "UCPD1_FRSTX1" bidirectional line)
-					(alternate "UCPD1_FRSTX2" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -22.86 180)
-					(length 2.54)
-					(name "PB1_QSPI_IO0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "25"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN12" bidirectional line)
-					(alternate "ADC3_IN1" bidirectional line)
-					(alternate "COMP1_INP" bidirectional line)
-					(alternate "COMP4_OUT" bidirectional line)
-					(alternate "HRTIM1_SCOUT" bidirectional line)
-					(alternate "LPUART1_DE" bidirectional line)
-					(alternate "LPUART1_RTS" bidirectional line)
-					(alternate "OPAMP3_VOUT" bidirectional line)
-					(alternate "OPAMP6_VINM" bidirectional line)
-					(alternate "OPAMP6_VINM1" bidirectional line)
-					(alternate "OPAMP6_VINM_SEC" bidirectional line)
-					(alternate "QUADSPI1_BK1_IO0" bidirectional line)
-					(alternate "TIM1_CH3N" bidirectional line)
-					(alternate "TIM3_CH4" bidirectional line)
-					(alternate "TIM8_CH3N" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 11.43 0)
-					(length 2.54)
-					(name "PB2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "26"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC2_IN12" bidirectional line)
-					(alternate "ADC3_EXTI2" bidirectional line)
-					(alternate "ADC4_EXTI2" bidirectional line)
-					(alternate "ADC5_EXTI2" bidirectional line)
-					(alternate "COMP4_INM" bidirectional line)
-					(alternate "HRTIM1_SCIN" bidirectional line)
-					(alternate "I2C3_SMBA" bidirectional line)
-					(alternate "LPTIM1_OUT" bidirectional line)
-					(alternate "OPAMP3_VINM" bidirectional line)
-					(alternate "OPAMP3_VINM0" bidirectional line)
-					(alternate "OPAMP3_VINM_SEC" bidirectional line)
-					(alternate "QUADSPI1_BK2_IO1" bidirectional line)
-					(alternate "RTC_OUT2" bidirectional line)
-					(alternate "TIM20_CH1" bidirectional line)
-					(alternate "TIM5_CH1" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 35.56 180)
-					(length 2.54)
-					(name "PB10_DRV_EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP5_INM" bidirectional line)
-					(alternate "DAC1_EXTI10" bidirectional line)
-					(alternate "DAC2_EXTI10" bidirectional line)
-					(alternate "DAC3_EXTI10" bidirectional line)
-					(alternate "DAC4_EXTI10" bidirectional line)
-					(alternate "HRTIM1_FLT3" bidirectional line)
-					(alternate "LPUART1_RX" bidirectional line)
-					(alternate "OPAMP3_VINM" bidirectional line)
-					(alternate "OPAMP3_VINM1" bidirectional line)
-					(alternate "OPAMP3_VINM_SEC" bidirectional line)
-					(alternate "OPAMP4_VINM" bidirectional line)
-					(alternate "OPAMP4_VINM0" bidirectional line)
-					(alternate "OPAMP4_VINM_SEC" bidirectional line)
-					(alternate "QUADSPI1_CLK" bidirectional line)
-					(alternate "SAI1_SCK_A" bidirectional line)
-					(alternate "TIM1_BKIN" bidirectional line)
-					(alternate "TIM2_CH3" bidirectional line)
-					(alternate "USART3_TX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -12.7 180)
-					(length 2.54)
-					(name "PB11_QSPI_NCS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_EXTI11" bidirectional line)
-					(alternate "ADC1_IN14" bidirectional line)
-					(alternate "ADC2_EXTI11" bidirectional line)
-					(alternate "ADC2_IN14" bidirectional line)
-					(alternate "COMP6_INP" bidirectional line)
-					(alternate "HRTIM1_FLT4" bidirectional line)
-					(alternate "LPUART1_TX" bidirectional line)
-					(alternate "OPAMP4_VINP" bidirectional line)
-					(alternate "OPAMP4_VINP_SEC" bidirectional line)
-					(alternate "OPAMP6_VOUT" bidirectional line)
-					(alternate "QUADSPI1_BK1_NCS" bidirectional line)
-					(alternate "TIM2_CH4" bidirectional line)
-					(alternate "USART3_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 13.97 180)
-					(length 2.54)
-					(name "PB12_PWM_L3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "34"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN11" bidirectional line)
-					(alternate "ADC4_IN3" bidirectional line)
-					(alternate "COMP7_INM" bidirectional line)
-					(alternate "FDCAN2_RX" bidirectional line)
-					(alternate "HRTIM1_CHC1" bidirectional line)
-					(alternate "I2C2_SMBA" bidirectional line)
-					(alternate "I2S2_WS" bidirectional line)
-					(alternate "LPUART1_DE" bidirectional line)
-					(alternate "LPUART1_RTS" bidirectional line)
-					(alternate "OPAMP4_VOUT" bidirectional line)
-					(alternate "OPAMP6_VINP" bidirectional line)
-					(alternate "OPAMP6_VINP_SEC" bidirectional line)
-					(alternate "SPI2_NSS" bidirectional line)
-					(alternate "TIM1_BKIN" bidirectional line)
-					(alternate "TIM5_ETR" bidirectional line)
-					(alternate "USART3_CK" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 16.51 180)
-					(length 2.54)
-					(name "PB13_PWM_H3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "35"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC3_IN5" bidirectional line)
-					(alternate "COMP5_INP" bidirectional line)
-					(alternate "FDCAN2_TX" bidirectional line)
-					(alternate "HRTIM1_CHC2" bidirectional line)
-					(alternate "I2S2_CK" bidirectional line)
-					(alternate "LPUART1_CTS" bidirectional line)
-					(alternate "OPAMP3_VINP" bidirectional line)
-					(alternate "OPAMP3_VINP_SEC" bidirectional line)
-					(alternate "OPAMP4_VINP" bidirectional line)
-					(alternate "OPAMP4_VINP_SEC" bidirectional line)
-					(alternate "OPAMP6_VINP" bidirectional line)
-					(alternate "OPAMP6_VINP_SEC" bidirectional line)
-					(alternate "SPI2_SCK" bidirectional line)
-					(alternate "TIM1_CH1N" bidirectional line)
-					(alternate "USART3_CTS" bidirectional line)
-					(alternate "USART3_NSS" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 44.45 180)
-					(length 2.54)
-					(name "PB14_SENS_A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "36"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_IN5" bidirectional line)
-					(alternate "ADC4_IN4" bidirectional line)
-					(alternate "COMP4_OUT" bidirectional line)
-					(alternate "COMP7_INP" bidirectional line)
-					(alternate "HRTIM1_CHD1" bidirectional line)
-					(alternate "OPAMP2_VINP" bidirectional line)
-					(alternate "OPAMP2_VINP_SEC" bidirectional line)
-					(alternate "OPAMP5_VINP" bidirectional line)
-					(alternate "OPAMP5_VINP_SEC" bidirectional line)
-					(alternate "SPI2_MISO" bidirectional line)
-					(alternate "TIM15_CH1" bidirectional line)
-					(alternate "TIM1_CH2N" bidirectional line)
-					(alternate "USART3_DE" bidirectional line)
-					(alternate "USART3_RTS" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 5.08 180)
-					(length 2.54)
-					(name "PB15_PHS_A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "37"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_EXTI15" bidirectional line)
-					(alternate "ADC2_EXTI15" bidirectional line)
-					(alternate "ADC2_IN15" bidirectional line)
-					(alternate "ADC4_IN5" bidirectional line)
-					(alternate "COMP3_OUT" bidirectional line)
-					(alternate "COMP6_INM" bidirectional line)
-					(alternate "HRTIM1_CHD2" bidirectional line)
-					(alternate "I2S2_SD" bidirectional line)
-					(alternate "OPAMP5_VINM" bidirectional line)
-					(alternate "OPAMP5_VINM0" bidirectional line)
-					(alternate "OPAMP5_VINM_SEC" bidirectional line)
-					(alternate "RTC_REFIN" bidirectional line)
-					(alternate "SPI2_MOSI" bidirectional line)
-					(alternate "TIM15_CH1N" bidirectional line)
-					(alternate "TIM15_CH2" bidirectional line)
-					(alternate "TIM1_CH3N" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -43.18 0)
-					(length 2.54)
-					(name "PC6_I2C4_SCL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "38"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP6_OUT" bidirectional line)
-					(alternate "HRTIM1_CHF1" bidirectional line)
-					(alternate "HRTIM1_EEV10" bidirectional line)
-					(alternate "I2C4_SCL" bidirectional line)
-					(alternate "I2S2_MCK" bidirectional line)
-					(alternate "TIM3_CH1" bidirectional line)
-					(alternate "TIM8_CH1" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -40.64 0)
-					(length 2.54)
-					(name "PC7_I2C4_SDA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "39"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP5_OUT" bidirectional line)
-					(alternate "HRTIM1_CHF2" bidirectional line)
-					(alternate "HRTIM1_FLT5" bidirectional line)
-					(alternate "I2C4_SDA" bidirectional line)
-					(alternate "I2S3_MCK" bidirectional line)
-					(alternate "TIM3_CH2" bidirectional line)
-					(alternate "TIM8_CH2" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 19.05 180)
-					(length 2.54)
-					(name "PC8_PWM_L2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "40"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP7_OUT" bidirectional line)
-					(alternate "HRTIM1_CHE1" bidirectional line)
-					(alternate "I2C3_SCL" bidirectional line)
-					(alternate "TIM20_CH3" bidirectional line)
-					(alternate "TIM3_CH3" bidirectional line)
-					(alternate "TIM8_CH3" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 21.59 180)
-					(length 2.54)
-					(name "PC9_PWM_H2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "41"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "DAC1_EXTI9" bidirectional line)
-					(alternate "DAC2_EXTI9" bidirectional line)
-					(alternate "DAC3_EXTI9" bidirectional line)
-					(alternate "DAC4_EXTI9" bidirectional line)
-					(alternate "HRTIM1_CHE2" bidirectional line)
-					(alternate "I2C3_SDA" bidirectional line)
-					(alternate "I2S_CKIN" bidirectional line)
-					(alternate "TIM3_CH4" bidirectional line)
-					(alternate "TIM8_BKIN2" bidirectional line)
-					(alternate "TIM8_CH4" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 39.37 180)
-					(length 2.54)
-					(name "PA8_SENS_C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "42"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC5_IN1" bidirectional line)
-					(alternate "COMP7_OUT" bidirectional line)
-					(alternate "FDCAN3_RX" bidirectional line)
-					(alternate "HRTIM1_CHA1" bidirectional line)
-					(alternate "I2C2_SDA" bidirectional line)
-					(alternate "I2C3_SCL" bidirectional line)
-					(alternate "I2S2_MCK" bidirectional line)
-					(alternate "OPAMP5_VOUT" bidirectional line)
-					(alternate "RCC_MCO" bidirectional line)
-					(alternate "SAI1_CK2" bidirectional line)
-					(alternate "SAI1_SCK_A" bidirectional line)
-					(alternate "TIM1_CH1" bidirectional line)
-					(alternate "TIM4_ETR" bidirectional line)
-					(alternate "USART1_CK" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 10.16 180)
-					(length 2.54)
-					(name "PA9_PHS_C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "43"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC5_IN2" bidirectional line)
-					(alternate "COMP5_OUT" bidirectional line)
-					(alternate "DAC1_EXTI9" bidirectional line)
-					(alternate "DAC2_EXTI9" bidirectional line)
-					(alternate "DAC3_EXTI9" bidirectional line)
-					(alternate "DAC4_EXTI9" bidirectional line)
-					(alternate "HRTIM1_CHA2" bidirectional line)
-					(alternate "I2C2_SCL" bidirectional line)
-					(alternate "I2C3_SMBA" bidirectional line)
-					(alternate "I2S3_MCK" bidirectional line)
-					(alternate "SAI1_FS_A" bidirectional line)
-					(alternate "TIM15_BKIN" bidirectional line)
-					(alternate "TIM1_CH2" bidirectional line)
-					(alternate "TIM2_CH3" bidirectional line)
-					(alternate "UCPD1_DBCC1" bidirectional line)
-					(alternate "USART1_TX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 24.13 180)
-					(length 2.54)
-					(name "PA10_PWM_L1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "44"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP6_OUT" bidirectional line)
-					(alternate "CRS_SYNC" bidirectional line)
-					(alternate "DAC1_EXTI10" bidirectional line)
-					(alternate "DAC2_EXTI10" bidirectional line)
-					(alternate "DAC3_EXTI10" bidirectional line)
-					(alternate "DAC4_EXTI10" bidirectional line)
-					(alternate "HRTIM1_CHB1" bidirectional line)
-					(alternate "I2C2_SMBA" bidirectional line)
-					(alternate "SAI1_D1" bidirectional line)
-					(alternate "SAI1_SD_A" bidirectional line)
-					(alternate "SPI2_MISO" bidirectional line)
-					(alternate "TIM17_BKIN" bidirectional line)
-					(alternate "TIM1_CH3" bidirectional line)
-					(alternate "TIM2_CH4" bidirectional line)
-					(alternate "TIM8_BKIN" bidirectional line)
-					(alternate "UCPD1_DBCC2" bidirectional line)
-					(alternate "USART1_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 26.67 180)
-					(length 2.54)
-					(name "PA11_PWM_H1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "45"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_EXTI11" bidirectional line)
-					(alternate "ADC2_EXTI11" bidirectional line)
-					(alternate "COMP1_OUT" bidirectional line)
-					(alternate "FDCAN1_RX" bidirectional line)
-					(alternate "HRTIM1_CHB2" bidirectional line)
-					(alternate "I2S2_SD" bidirectional line)
-					(alternate "SPI2_MOSI" bidirectional line)
-					(alternate "TIM1_BKIN2" bidirectional line)
-					(alternate "TIM1_CH1N" bidirectional line)
-					(alternate "TIM1_CH4" bidirectional line)
-					(alternate "TIM4_CH1" bidirectional line)
-					(alternate "USART1_CTS" bidirectional line)
-					(alternate "USART1_NSS" bidirectional line)
-					(alternate "USB_DM" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 33.02 180)
-					(length 2.54)
-					(name "PA12_DRV_FLT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "46"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP2_OUT" bidirectional line)
-					(alternate "FDCAN1_TX" bidirectional line)
-					(alternate "HRTIM1_FLT1" bidirectional line)
-					(alternate "I2S_CKIN" bidirectional line)
-					(alternate "TIM16_CH1" bidirectional line)
-					(alternate "TIM1_CH2N" bidirectional line)
-					(alternate "TIM1_ETR" bidirectional line)
-					(alternate "TIM4_CH2" bidirectional line)
-					(alternate "USART1_DE" bidirectional line)
-					(alternate "USART1_RTS" bidirectional line)
-					(alternate "USB_DP" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -30.48 0)
-					(length 2.54)
-					(name "PA13_SWDIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "49"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C1_SCL" bidirectional line)
-					(alternate "I2C4_SCL" bidirectional line)
-					(alternate "IR_OUT" bidirectional line)
-					(alternate "SAI1_SD_B" bidirectional line)
-					(alternate "SYS_JTMS-SWDIO" bidirectional line)
-					(alternate "TIM16_CH1N" bidirectional line)
-					(alternate "TIM4_CH3" bidirectional line)
-					(alternate "USART3_CTS" bidirectional line)
-					(alternate "USART3_NSS" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -27.94 0)
-					(length 2.54)
-					(name "PA14_SWCLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "50"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "I2C4_SMBA" bidirectional line)
-					(alternate "LPTIM1_OUT" bidirectional line)
-					(alternate "SAI1_FS_B" bidirectional line)
-					(alternate "SYS_JTCK-SWCLK" bidirectional line)
-					(alternate "TIM1_BKIN" bidirectional line)
-					(alternate "TIM8_CH2" bidirectional line)
-					(alternate "USART2_TX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -35.56 180)
-					(length 2.54)
-					(name "PA15_I2C1_SCL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "51"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_EXTI15" bidirectional line)
-					(alternate "ADC2_EXTI15" bidirectional line)
-					(alternate "FDCAN3_TX" bidirectional line)
-					(alternate "HRTIM1_FLT2" bidirectional line)
-					(alternate "I2C1_SCL" bidirectional line)
-					(alternate "I2S3_WS" bidirectional line)
-					(alternate "SPI1_NSS" bidirectional line)
-					(alternate "SPI3_NSS" bidirectional line)
-					(alternate "SYS_JTDI" bidirectional line)
-					(alternate "TIM1_BKIN" bidirectional line)
-					(alternate "TIM2_CH1" bidirectional line)
-					(alternate "TIM2_ETR" bidirectional line)
-					(alternate "TIM8_CH1" bidirectional line)
-					(alternate "UART4_DE" bidirectional line)
-					(alternate "UART4_RTS" bidirectional line)
-					(alternate "USART2_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -43.18 180)
-					(length 2.54)
-					(name "PC10_SPI_SCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "52"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "DAC1_EXTI10" bidirectional line)
-					(alternate "DAC2_EXTI10" bidirectional line)
-					(alternate "DAC3_EXTI10" bidirectional line)
-					(alternate "DAC4_EXTI10" bidirectional line)
-					(alternate "HRTIM1_FLT6" bidirectional line)
-					(alternate "I2S3_CK" bidirectional line)
-					(alternate "SPI3_SCK" bidirectional line)
-					(alternate "TIM8_CH1N" bidirectional line)
-					(alternate "UART4_TX" bidirectional line)
-					(alternate "USART3_TX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -45.72 180)
-					(length 2.54)
-					(name "PC11_SPI_MISO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "53"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1_EXTI11" bidirectional line)
-					(alternate "ADC2_EXTI11" bidirectional line)
-					(alternate "HRTIM1_EEV2" bidirectional line)
-					(alternate "I2C3_SDA" bidirectional line)
-					(alternate "SPI3_MISO" bidirectional line)
-					(alternate "TIM8_CH2N" bidirectional line)
-					(alternate "UART4_RX" bidirectional line)
-					(alternate "USART3_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -48.26 180)
-					(length 2.54)
-					(name "PC12_SPI_MOSI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "54"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "HRTIM1_EEV1" bidirectional line)
-					(alternate "I2S3_SD" bidirectional line)
-					(alternate "SPI3_MOSI" bidirectional line)
-					(alternate "TIM5_CH2" bidirectional line)
-					(alternate "TIM8_CH3N" bidirectional line)
-					(alternate "UART5_TX" bidirectional line)
-					(alternate "UCPD1_FRSTX1" bidirectional line)
-					(alternate "UCPD1_FRSTX2" bidirectional line)
-					(alternate "USART3_CK" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -40.64 180)
-					(length 2.54)
-					(name "PD2_SPI_CS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "55"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC3_EXTI2" bidirectional line)
-					(alternate "ADC4_EXTI2" bidirectional line)
-					(alternate "ADC5_EXTI2" bidirectional line)
-					(alternate "TIM3_ETR" bidirectional line)
-					(alternate "TIM8_BKIN" bidirectional line)
-					(alternate "UART5_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -33.02 0)
-					(length 2.54)
-					(name "PB3_SWO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "56"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC3_EXTI3" bidirectional line)
-					(alternate "ADC4_EXTI3" bidirectional line)
-					(alternate "ADC5_EXTI3" bidirectional line)
-					(alternate "CRS_SYNC" bidirectional line)
-					(alternate "FDCAN3_RX" bidirectional line)
-					(alternate "HRTIM1_EEV9" bidirectional line)
-					(alternate "HRTIM1_SCOUT" bidirectional line)
-					(alternate "I2S3_CK" bidirectional line)
-					(alternate "SAI1_SCK_B" bidirectional line)
-					(alternate "SPI1_SCK" bidirectional line)
-					(alternate "SPI3_SCK" bidirectional line)
-					(alternate "SYS_JTDO-SWO" bidirectional line)
-					(alternate "TIM2_CH2" bidirectional line)
-					(alternate "TIM3_ETR" bidirectional line)
-					(alternate "TIM4_ETR" bidirectional line)
-					(alternate "TIM8_CH1N" bidirectional line)
-					(alternate "USART2_TX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 8.89 0)
-					(length 2.54)
-					(name "PB4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "57"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "FDCAN3_TX" bidirectional line)
-					(alternate "HRTIM1_EEV7" bidirectional line)
-					(alternate "SAI1_MCLK_B" bidirectional line)
-					(alternate "SPI1_MISO" bidirectional line)
-					(alternate "SPI3_MISO" bidirectional line)
-					(alternate "SYS_JTRST" bidirectional line)
-					(alternate "TIM16_CH1" bidirectional line)
-					(alternate "TIM17_BKIN" bidirectional line)
-					(alternate "TIM3_CH1" bidirectional line)
-					(alternate "TIM8_CH2N" bidirectional line)
-					(alternate "UART5_DE" bidirectional line)
-					(alternate "UART5_RTS" bidirectional line)
-					(alternate "UCPD1_CC2" bidirectional line)
-					(alternate "USART2_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -17.78 0)
-					(length 2.54)
-					(name "PB5_CAN_RX"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "58"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "FDCAN2_RX" bidirectional line)
-					(alternate "HRTIM1_EEV6" bidirectional line)
-					(alternate "I2C1_SMBA" bidirectional line)
-					(alternate "I2C3_SDA" bidirectional line)
-					(alternate "I2S3_SD" bidirectional line)
-					(alternate "LPTIM1_IN1" bidirectional line)
-					(alternate "SAI1_SD_B" bidirectional line)
-					(alternate "SPI1_MOSI" bidirectional line)
-					(alternate "SPI3_MOSI" bidirectional line)
-					(alternate "TIM16_BKIN" bidirectional line)
-					(alternate "TIM17_CH1" bidirectional line)
-					(alternate "TIM3_CH2" bidirectional line)
-					(alternate "TIM8_CH3N" bidirectional line)
-					(alternate "UART5_CTS" bidirectional line)
-					(alternate "USART2_CK" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -20.32 0)
-					(length 2.54)
-					(name "PB6_CAN_TX"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "59"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP4_OUT" bidirectional line)
-					(alternate "FDCAN2_TX" bidirectional line)
-					(alternate "HRTIM1_EEV4" bidirectional line)
-					(alternate "HRTIM1_SCIN" bidirectional line)
-					(alternate "LPTIM1_ETR" bidirectional line)
-					(alternate "SAI1_FS_B" bidirectional line)
-					(alternate "TIM16_CH1N" bidirectional line)
-					(alternate "TIM4_CH1" bidirectional line)
-					(alternate "TIM8_BKIN2" bidirectional line)
-					(alternate "TIM8_CH1" bidirectional line)
-					(alternate "TIM8_ETR" bidirectional line)
-					(alternate "UCPD1_CC1" bidirectional line)
-					(alternate "USART1_TX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 19.05 -38.1 180)
-					(length 2.54)
-					(name "PB7_I2C1_SDA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "60"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP3_OUT" bidirectional line)
-					(alternate "HRTIM1_EEV3" bidirectional line)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "I2C4_SDA" bidirectional line)
-					(alternate "LPTIM1_IN2" bidirectional line)
-					(alternate "SYS_PVD_IN" bidirectional line)
-					(alternate "TIM17_CH1N" bidirectional line)
-					(alternate "TIM3_CH4" bidirectional line)
-					(alternate "TIM4_CH2" bidirectional line)
-					(alternate "TIM8_BKIN" bidirectional line)
-					(alternate "UART4_CTS" bidirectional line)
-					(alternate "USART1_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 -12.7 0)
-					(length 2.54)
-					(name "PB8_BOOT0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "61"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP1_OUT" bidirectional line)
-					(alternate "FDCAN1_RX" bidirectional line)
-					(alternate "HRTIM1_EEV8" bidirectional line)
-					(alternate "I2C1_SCL" bidirectional line)
-					(alternate "SAI1_CK1" bidirectional line)
-					(alternate "SAI1_MCLK_A" bidirectional line)
-					(alternate "TIM16_CH1" bidirectional line)
-					(alternate "TIM1_BKIN" bidirectional line)
-					(alternate "TIM4_CH3" bidirectional line)
-					(alternate "TIM8_CH2" bidirectional line)
-					(alternate "USART3_RX" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -16.51 6.35 0)
-					(length 2.54)
-					(name "PB9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "62"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "COMP2_OUT" bidirectional line)
-					(alternate "DAC1_EXTI9" bidirectional line)
-					(alternate "DAC2_EXTI9" bidirectional line)
-					(alternate "DAC3_EXTI9" bidirectional line)
-					(alternate "DAC4_EXTI9" bidirectional line)
-					(alternate "FDCAN1_TX" bidirectional line)
-					(alternate "HRTIM1_EEV5" bidirectional line)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "IR_OUT" bidirectional line)
-					(alternate "SAI1_D2" bidirectional line)
-					(alternate "SAI1_FS_A" bidirectional line)
-					(alternate "TIM17_CH1" bidirectional line)
-					(alternate "TIM1_CH3N" bidirectional line)
-					(alternate "TIM4_CH4" bidirectional line)
-					(alternate "TIM8_CH3" bidirectional line)
-					(alternate "USART3_TX" bidirectional line)
-				)
-			)
-			(symbol "STM32G474_VESC_1_2_1"
-				(rectangle
-					(start -5.08 48.26)
-					(end 7.62 27.94)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at -7.62 34.29 0)
-					(length 2.54)
-					(name "VBAT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 31.75 0)
-					(length 2.54)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 36.83 0)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 10.16 34.29 180)
-					(length 2.54)
-					(name "VSSA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 41.91 180)
-					(length 2.54)
-					(name "VREF+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "VREFBUF_OUT" bidirectional line)
-				)
-				(pin power_in line
-					(at 10.16 39.37 180)
-					(length 2.54)
-					(name "VDDA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 31.75 0)
-					(length 2.54)
-					(hide yes)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 39.37 0)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "32"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 31.75 0)
-					(length 2.54)
-					(hide yes)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "47"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 41.91 0)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "48"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 31.75 0)
-					(length 2.54)
-					(hide yes)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "63"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 44.45 0)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "64"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "besc:STM32G474_VESC"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6361,7 +4496,7 @@
 				(pin bidirectional line
 					(at -16.51 31.75 0)
 					(length 2.54)
-					(name "PC3_TEMP_BRD"
+					(name "PC3_TEMP_BRD1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6390,7 +4525,7 @@
 					(alternate "TIM1_CH4" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -16.51 26.67 0)
+					(at -16.51 21.59 0)
 					(length 2.54)
 					(name "PA0_HALL_W"
 						(effects
@@ -6422,7 +4557,7 @@
 					(alternate "USART2_NSS" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -16.51 24.13 0)
+					(at -16.51 19.05 0)
 					(length 2.54)
 					(name "PA1_HALL_V"
 						(effects
@@ -6456,7 +4591,7 @@
 					(alternate "USART2_RTS" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -16.51 21.59 0)
+					(at -16.51 16.51 0)
 					(length 2.54)
 					(name "PA2_HALL_U"
 						(effects
@@ -6557,7 +4692,7 @@
 					(alternate "USART2_CK" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -16.51 19.05 0)
+					(at -16.51 13.97 0)
 					(length 2.54)
 					(name "PA5_TEMP_MOT"
 						(effects
@@ -6671,9 +4806,9 @@
 					(alternate "USART1_TX" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -16.51 3.81 0)
+					(at -16.51 26.67 0)
 					(length 2.54)
-					(name "PC5"
+					(name "PC5_TEMP_BRD3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6767,9 +4902,9 @@
 					(alternate "TIM8_CH3N" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -16.51 11.43 0)
+					(at -16.51 29.21 0)
 					(length 2.54)
-					(name "PB2"
+					(name "PB2_TEMP_BRD2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7492,7 +5627,7 @@
 					(alternate "USART2_TX" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -16.51 8.89 0)
+					(at -16.51 6.35 0)
 					(length 2.54)
 					(name "PB4"
 						(effects
@@ -7647,7 +5782,7 @@
 					(alternate "USART3_RX" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -16.51 6.35 0)
+					(at -16.51 3.81 0)
 					(length 2.54)
 					(name "PB9"
 						(effects
@@ -9057,7 +7192,7 @@
 	)
 	(text "VBUS sense: R112 220k / R115 10k, ratio 1/23\n33 V -> 1.43 V (ADC max 2.9 V)\nResolution: 2.9 V / 4096 x 23 = 16 mV (ELE-DEV-03: 100 mV)\nAccuracy: 1% resistors -> ~2%"
 		(exclude_from_sim no)
-		(at 43.434 19.558 0)
+		(at 43.688 17.018 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9149,7 +7284,7 @@
 	)
 	(text "wide enough trace so the fuse blows first"
 		(exclude_from_sim no)
-		(at 35.306 83.82 0)
+		(at 35.306 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9179,7 +7314,7 @@
 	)
 	(text "Hall inputs: 26 V short protection\nSeries 10k: (26 - 3.6) / 10k = 2.2 mA max into clamp\nD104 clamps MCU pins <= 3.6 V\nPull-ups 10k, connector side (halls are open-collector)\nShort: (26 - 3.3) / 10k = 2.3 mA back-feed per line"
 		(exclude_from_sim no)
-		(at -7.366 64.77 0)
+		(at -7.366 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9210,7 +7345,7 @@
 		(uuid "013b5d81-2b18-4ae8-a855-bc7e225f9b0a")
 	)
 	(junction
-		(at 59.69 63.5)
+		(at 59.69 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0756600f-6318-43fa-b78c-5a11b1d943f9")
@@ -9234,7 +7369,19 @@
 		(uuid "21ae8cbe-f036-43fb-a495-0db9e48a068e")
 	)
 	(junction
-		(at 26.67 36.83)
+		(at 17.78 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22c7066e-2a34-49cc-8829-3e6bc2145ed8")
+	)
+	(junction
+		(at 60.96 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "243d8dca-267a-405a-a5d7-e62c0b5a3fa6")
+	)
+	(junction
+		(at 27.94 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2acf9cf6-48eb-486f-99d8-f6d4062ec7e1")
@@ -9276,16 +7423,22 @@
 		(uuid "39ab929f-44c1-4b7e-a2f7-057da4a85b7e")
 	)
 	(junction
-		(at 60.96 29.21)
+		(at 17.78 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42ce6660-6d14-4823-9097-bddfb0182c29")
+		(uuid "45e8ea32-715c-43f3-a11a-d215e6fe91bd")
 	)
 	(junction
 		(at 43.18 186.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "673bd6df-7d37-4878-aecc-366991769452")
+	)
+	(junction
+		(at 66.04 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "677aa18c-3d0b-4630-8ee6-714d29108d59")
 	)
 	(junction
 		(at 19.05 179.07)
@@ -9336,19 +7489,31 @@
 		(uuid "8d287993-cda9-4722-a7f3-c930710a96e8")
 	)
 	(junction
-		(at 62.23 66.04)
+		(at 27.94 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ec02cdf-995a-4e2d-81df-e078c0918f0b")
+	)
+	(junction
+		(at 62.23 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "948e885f-a502-4802-b30a-703aa532d8a4")
 	)
 	(junction
-		(at 40.64 50.8)
+		(at 17.78 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e1aaf96-c951-4f5c-b25d-30e71064e332")
+	)
+	(junction
+		(at 40.64 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a4c731c3-00eb-46d4-822f-0b1619483794")
 	)
 	(junction
-		(at 57.15 60.96)
+		(at 57.15 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a5a4de90-e414-4d29-a3f5-e025cc77da19")
@@ -9366,25 +7531,31 @@
 		(uuid "ac82e661-a4e1-4cc3-b976-d6bea0021c44")
 	)
 	(junction
+		(at 31.75 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "afeaeed2-79bd-4cac-a252-163d888beafa")
+	)
+	(junction
 		(at 59.69 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b567dd8b-5d86-4473-beda-f275b6ad44a7")
 	)
 	(junction
-		(at 41.91 68.58)
+		(at 41.91 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6eacc51-1a7e-46f5-b7c9-d6b51b9b5f69")
 	)
 	(junction
-		(at 36.83 60.96)
+		(at 36.83 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9abdcaa-02ff-4b99-a441-832498b408a3")
 	)
 	(junction
-		(at 67.31 66.04)
+		(at 67.31 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd0005d4-7f19-498f-8df2-091fc6f4e8e0")
@@ -9402,12 +7573,6 @@
 		(uuid "c08fa26a-c385-49f0-b316-b558b4972755")
 	)
 	(junction
-		(at 66.04 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c4645394-253a-489d-a10b-4cde01ca1659")
-	)
-	(junction
 		(at 77.47 179.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9420,7 +7585,7 @@
 		(uuid "c7c2affb-c45a-4edc-ab53-fd05c397033b")
 	)
 	(junction
-		(at 54.61 58.42)
+		(at 54.61 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cea1a463-9507-4826-a2fa-2105b19be6db")
@@ -9438,13 +7603,13 @@
 		(uuid "da4ae922-31fe-48d4-a755-00f1faff863e")
 	)
 	(junction
-		(at 36.83 50.8)
+		(at 36.83 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de68b05d-1c8b-4f5c-a56c-b73a5debb7a2")
 	)
 	(junction
-		(at 44.45 66.04)
+		(at 44.45 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e34405c9-3949-4bc2-9f86-b70db6ccdc3a")
@@ -9456,7 +7621,19 @@
 		(uuid "e3bffab2-68e5-4c4a-9c90-4b620b3a8861")
 	)
 	(junction
-		(at 33.02 58.42)
+		(at 31.75 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6334441-abfe-4fa5-8ab4-7f82f32fcb3a")
+	)
+	(junction
+		(at 27.94 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9cef209-698c-466e-bc01-59d6fc1d9c50")
+	)
+	(junction
+		(at 33.02 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec02c8bc-0d23-4580-8dae-3eceb62f4cde")
@@ -9474,7 +7651,7 @@
 		(uuid "efe30483-b851-45ca-a238-7e537bab36dd")
 	)
 	(junction
-		(at 33.02 50.8)
+		(at 33.02 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f040e0f2-631d-496f-b403-99abcd68e197")
@@ -9492,13 +7669,19 @@
 		(uuid "f30e422c-d454-496d-beac-04929e594d4c")
 	)
 	(junction
+		(at 31.75 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f56195a4-5ae0-4a24-91b5-67e7500a33c2")
+	)
+	(junction
 		(at 43.18 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f73cf230-b393-4666-9e3b-feb326f7455e")
 	)
 	(junction
-		(at 40.64 63.5)
+		(at 40.64 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9ec0be9-6b1e-4339-a545-615f571cd155")
@@ -9510,10 +7693,6 @@
 	(no_connect
 		(at 74.93 86.36)
 		(uuid "5eda5d70-6eff-4bdb-9dde-b03f35539045")
-	)
-	(no_connect
-		(at 74.93 73.66)
-		(uuid "6cfb15ca-4eb2-404f-bbc9-d6d358d63601")
 	)
 	(no_connect
 		(at 74.93 78.74)
@@ -9531,13 +7710,9 @@
 		(at 74.93 83.82)
 		(uuid "a748e5d0-d90b-4695-b1a1-d579d89e57f6")
 	)
-	(no_connect
-		(at 74.93 76.2)
-		(uuid "a96f2393-15d4-47f5-a0d7-6efd54472873")
-	)
 	(wire
 		(pts
-			(xy 40.64 63.5) (xy 46.99 63.5)
+			(xy 40.64 68.58) (xy 46.99 68.58)
 		)
 		(stroke
 			(width 0)
@@ -9637,7 +7812,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 66.04) (xy 46.99 66.04)
+			(xy 44.45 71.12) (xy 46.99 71.12)
 		)
 		(stroke
 			(width 0)
@@ -9657,7 +7832,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 50.8) (xy 40.64 50.8)
+			(xy 44.45 55.88) (xy 40.64 55.88)
 		)
 		(stroke
 			(width 0)
@@ -9687,6 +7862,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 29.21) (xy 69.85 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1082139d-c17b-4a3f-9d54-4a89933b51d7")
+	)
+	(wire
+		(pts
 			(xy 24.13 125.73) (xy 22.86 125.73)
 		)
 		(stroke
@@ -9694,6 +7879,16 @@
 			(type default)
 		)
 		(uuid "120f4290-968a-4d54-aaf8-fb7d8fc95c09")
+	)
+	(wire
+		(pts
+			(xy 27.94 45.72) (xy 27.94 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "153dc011-564c-43a7-b991-d6a2e5a632c8")
 	)
 	(wire
 		(pts
@@ -9707,7 +7902,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 49.53) (xy 33.02 50.8)
+			(xy 33.02 54.61) (xy 33.02 55.88)
 		)
 		(stroke
 			(width 0)
@@ -9747,7 +7942,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 60.96) (xy 46.99 60.96)
+			(xy 36.83 66.04) (xy 46.99 66.04)
 		)
 		(stroke
 			(width 0)
@@ -9787,7 +7982,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 53.34) (xy 74.93 53.34)
+			(xy 49.53 53.34) (xy 74.93 53.34)
 		)
 		(stroke
 			(width 0)
@@ -9797,7 +7992,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 66.04) (xy 74.93 66.04)
+			(xy 62.23 71.12) (xy 74.93 71.12)
 		)
 		(stroke
 			(width 0)
@@ -9857,7 +8052,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 66.04) (xy 62.23 67.31)
+			(xy 62.23 71.12) (xy 62.23 72.39)
 		)
 		(stroke
 			(width 0)
@@ -9874,6 +8069,16 @@
 			(type default)
 		)
 		(uuid "24164853-487a-4c65-8f72-2d4f7c05f2f3")
+	)
+	(wire
+		(pts
+			(xy 48.26 36.83) (xy 31.75 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24298657-68ad-4d58-8ec0-2aea7d30551f")
 	)
 	(wire
 		(pts
@@ -9907,7 +8112,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 50.8) (xy 33.02 50.8)
+			(xy 36.83 55.88) (xy 33.02 55.88)
 		)
 		(stroke
 			(width 0)
@@ -9924,6 +8129,16 @@
 			(type default)
 		)
 		(uuid "28732d33-359a-453c-8d1b-ebaaf84807a1")
+	)
+	(wire
+		(pts
+			(xy 27.94 31.75) (xy 27.94 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a7c901b-5848-413b-b280-601b263280c2")
 	)
 	(wire
 		(pts
@@ -9977,7 +8192,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 67.31) (xy 59.69 63.5)
+			(xy 59.69 72.39) (xy 59.69 68.58)
 		)
 		(stroke
 			(width 0)
@@ -10014,6 +8229,16 @@
 			(type default)
 		)
 		(uuid "30a12ac7-9161-4a92-a492-f2eb516b0126")
+	)
+	(wire
+		(pts
+			(xy 46.99 58.42) (xy 74.93 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "318efa6d-7369-4178-aaa7-e7d0ffb82826")
 	)
 	(wire
 		(pts
@@ -10087,7 +8312,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 66.04) (xy 62.23 66.04)
+			(xy 52.07 71.12) (xy 62.23 71.12)
 		)
 		(stroke
 			(width 0)
@@ -10127,7 +8352,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 68.58) (xy 34.29 68.58)
+			(xy 30.48 73.66) (xy 34.29 73.66)
 		)
 		(stroke
 			(width 0)
@@ -10207,23 +8432,13 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 44.45) (xy 21.59 46.99)
+			(xy 20.32 17.78) (xy 17.78 17.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "42001624-f8b0-4051-9963-9eba3b3fad85")
-	)
-	(wire
-		(pts
-			(xy 44.45 27.94) (xy 44.45 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42fdf1b3-43d1-4e1d-91bf-b17bf3264808")
 	)
 	(wire
 		(pts
@@ -10264,6 +8479,26 @@
 			(type default)
 		)
 		(uuid "47a4225c-5425-4017-921b-c736179f65c0")
+	)
+	(wire
+		(pts
+			(xy 20.32 31.75) (xy 17.78 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aad9cd3-d189-4fc9-9866-f12175cd24d4")
+	)
+	(wire
+		(pts
+			(xy 25.4 45.72) (xy 27.94 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e32ccd4-0b06-4b2f-8e8d-3fea94f1371c")
 	)
 	(wire
 		(pts
@@ -10387,7 +8622,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 58.42) (xy 33.02 58.42)
+			(xy 30.48 63.5) (xy 33.02 63.5)
 		)
 		(stroke
 			(width 0)
@@ -10397,7 +8632,17 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 68.58) (xy 45.72 68.58)
+			(xy 48.26 55.88) (xy 48.26 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d6cacdf-2a86-43d2-b259-67908bd31ed1")
+	)
+	(wire
+		(pts
+			(xy 41.91 73.66) (xy 45.72 73.66)
 		)
 		(stroke
 			(width 0)
@@ -10427,13 +8672,23 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 57.15) (xy 44.45 66.04)
+			(xy 44.45 62.23) (xy 44.45 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "61ab1fe3-9e1d-44cb-9f1e-edfbf37e9c9c")
+	)
+	(wire
+		(pts
+			(xy 49.53 22.86) (xy 31.75 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6354d2c2-91c5-45c1-ae1f-ed25543f6b65")
 	)
 	(wire
 		(pts
@@ -10457,7 +8712,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 71.12) (xy 31.75 73.66)
+			(xy 31.75 76.2) (xy 31.75 78.74)
 		)
 		(stroke
 			(width 0)
@@ -10467,7 +8722,17 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 58.42) (xy 46.99 58.42)
+			(xy 17.78 45.72) (xy 17.78 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "687a0533-2ad1-4748-bf42-cf07232f03f8")
+	)
+	(wire
+		(pts
+			(xy 33.02 63.5) (xy 46.99 63.5)
 		)
 		(stroke
 			(width 0)
@@ -10507,6 +8772,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 55.88) (xy 74.93 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b685226-c447-4e03-b42f-f5af1afd54b3")
+	)
+	(wire
+		(pts
 			(xy 21.59 147.32) (xy 21.59 148.59)
 		)
 		(stroke
@@ -10514,6 +8789,16 @@
 			(type default)
 		)
 		(uuid "6c7db321-16a6-4a3c-9334-9afab9c86d4a")
+	)
+	(wire
+		(pts
+			(xy 31.75 50.8) (xy 46.99 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ddf58ea-4c69-45d1-8c4a-0cfb28b5e98b")
 	)
 	(wire
 		(pts
@@ -10577,7 +8862,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 63.5) (xy 40.64 63.5)
+			(xy 30.48 68.58) (xy 40.64 68.58)
 		)
 		(stroke
 			(width 0)
@@ -10677,6 +8962,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 29.21) (xy 66.04 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "793bfafc-9838-41d3-9000-64802f131b03")
+	)
+	(wire
+		(pts
 			(xy 19.05 181.61) (xy 19.05 184.15)
 		)
 		(stroke
@@ -10717,7 +9012,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 71.12) (xy 31.75 71.12)
+			(xy 30.48 76.2) (xy 31.75 76.2)
 		)
 		(stroke
 			(width 0)
@@ -10734,16 +9029,6 @@
 			(type default)
 		)
 		(uuid "7c7e8478-d7bc-477f-975e-11853df698f3")
-	)
-	(wire
-		(pts
-			(xy 26.67 36.83) (xy 48.26 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d19a1a2-356c-4793-968f-6c09049a7525")
 	)
 	(wire
 		(pts
@@ -10787,7 +9072,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 36.83) (xy 48.26 53.34)
+			(xy 49.53 22.86) (xy 49.53 53.34)
 		)
 		(stroke
 			(width 0)
@@ -10797,7 +9082,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 46.99) (xy 26.67 46.99)
+			(xy 17.78 17.78) (xy 17.78 22.86)
 		)
 		(stroke
 			(width 0)
@@ -10867,7 +9152,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 68.58) (xy 41.91 68.58)
+			(xy 39.37 73.66) (xy 41.91 73.66)
 		)
 		(stroke
 			(width 0)
@@ -10897,7 +9182,17 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 50.8) (xy 36.83 50.8)
+			(xy 31.75 36.83) (xy 27.94 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8abaffa7-f070-44d0-a948-79a888f0699c")
+	)
+	(wire
+		(pts
+			(xy 40.64 55.88) (xy 36.83 55.88)
 		)
 		(stroke
 			(width 0)
@@ -10917,7 +9212,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 50.8) (xy 33.02 52.07)
+			(xy 33.02 55.88) (xy 33.02 57.15)
 		)
 		(stroke
 			(width 0)
@@ -10927,7 +9222,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 60.96) (xy 57.15 67.31)
+			(xy 57.15 66.04) (xy 57.15 72.39)
 		)
 		(stroke
 			(width 0)
@@ -10947,7 +9242,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 74.93) (xy 67.31 73.66)
+			(xy 67.31 80.01) (xy 67.31 78.74)
 		)
 		(stroke
 			(width 0)
@@ -10967,7 +9262,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 57.15) (xy 40.64 63.5)
+			(xy 40.64 62.23) (xy 40.64 68.58)
 		)
 		(stroke
 			(width 0)
@@ -11097,7 +9392,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 57.15) (xy 36.83 60.96)
+			(xy 36.83 62.23) (xy 36.83 66.04)
 		)
 		(stroke
 			(width 0)
@@ -11197,7 +9492,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 66.04) (xy 44.45 66.04)
+			(xy 30.48 71.12) (xy 44.45 71.12)
 		)
 		(stroke
 			(width 0)
@@ -11207,7 +9502,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 50.8) (xy 40.64 52.07)
+			(xy 40.64 55.88) (xy 40.64 57.15)
 		)
 		(stroke
 			(width 0)
@@ -11237,7 +9532,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 39.37) (xy 21.59 36.83)
+			(xy 25.4 17.78) (xy 27.94 17.78)
 		)
 		(stroke
 			(width 0)
@@ -11247,7 +9542,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 36.83) (xy 26.67 36.83)
+			(xy 27.94 17.78) (xy 27.94 22.86)
 		)
 		(stroke
 			(width 0)
@@ -11284,6 +9579,16 @@
 			(type default)
 		)
 		(uuid "af887828-d9b0-45ea-ae06-7afd30bd152e")
+	)
+	(wire
+		(pts
+			(xy 60.96 29.21) (xy 60.96 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afb14d8c-7001-4d1e-8a38-2283ca5bad18")
 	)
 	(wire
 		(pts
@@ -11377,7 +9682,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 50.8) (xy 36.83 52.07)
+			(xy 36.83 55.88) (xy 36.83 57.15)
 		)
 		(stroke
 			(width 0)
@@ -11387,7 +9692,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 58.42) (xy 54.61 67.31)
+			(xy 54.61 63.5) (xy 54.61 72.39)
 		)
 		(stroke
 			(width 0)
@@ -11397,7 +9702,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 74.93) (xy 41.91 73.66)
+			(xy 41.91 80.01) (xy 41.91 78.74)
 		)
 		(stroke
 			(width 0)
@@ -11407,7 +9712,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 63.5) (xy 74.93 63.5)
+			(xy 52.07 68.58) (xy 74.93 68.58)
 		)
 		(stroke
 			(width 0)
@@ -11527,7 +9832,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 60.96) (xy 36.83 60.96)
+			(xy 30.48 66.04) (xy 36.83 66.04)
 		)
 		(stroke
 			(width 0)
@@ -11537,7 +9842,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 57.15) (xy 33.02 58.42)
+			(xy 33.02 62.23) (xy 33.02 63.5)
 		)
 		(stroke
 			(width 0)
@@ -11574,6 +9879,16 @@
 			(type default)
 		)
 		(uuid "cfaa6fa2-b76c-4579-83f7-07f5ecc53053")
+	)
+	(wire
+		(pts
+			(xy 27.94 50.8) (xy 31.75 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d28e5274-9ae3-414d-abdc-576d901450eb")
 	)
 	(wire
 		(pts
@@ -11647,7 +9962,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 58.42) (xy 74.93 58.42)
+			(xy 52.07 63.5) (xy 74.93 63.5)
 		)
 		(stroke
 			(width 0)
@@ -11697,23 +10012,13 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 29.21) (xy 52.07 29.21)
+			(xy 17.78 31.75) (xy 17.78 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e23303eb-c115-4940-b1e9-eea0b727210c")
-	)
-	(wire
-		(pts
-			(xy 26.67 48.26) (xy 26.67 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2adb4dd-0e66-4771-a4a1-e74c5e1b48cb")
+		(uuid "e2bda295-c9ec-4829-b3a9-273acd0b2add")
 	)
 	(wire
 		(pts
@@ -11747,6 +10052,16 @@
 	)
 	(wire
 		(pts
+			(xy 20.32 45.72) (xy 17.78 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8921641-a866-488d-87c6-5795fa907318")
+	)
+	(wire
+		(pts
 			(xy 152.4 81.28) (xy 162.56 81.28)
 		)
 		(stroke
@@ -11754,6 +10069,16 @@
 			(type default)
 		)
 		(uuid "e921b9e7-655a-44fa-9714-e2aac91d18d0")
+	)
+	(wire
+		(pts
+			(xy 25.4 31.75) (xy 27.94 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb67cc08-5569-47ae-9608-b48fac3a35d9")
 	)
 	(wire
 		(pts
@@ -11777,23 +10102,23 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 29.21) (xy 69.85 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eea5ad85-171d-486f-b8a5-670553ca304b")
-	)
-	(wire
-		(pts
-			(xy 67.31 66.04) (xy 67.31 68.58)
+			(xy 67.31 71.12) (xy 67.31 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "eed1786c-ee1a-47fd-858a-0fb621817148")
+	)
+	(wire
+		(pts
+			(xy 46.99 50.8) (xy 46.99 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef2269b0-021f-427f-86fd-1ab027bf194c")
 	)
 	(wire
 		(pts
@@ -11867,7 +10192,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 33.02) (xy 26.67 36.83)
+			(xy 31.75 22.86) (xy 27.94 22.86)
 		)
 		(stroke
 			(width 0)
@@ -11937,7 +10262,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 50.8) (xy 44.45 52.07)
+			(xy 44.45 55.88) (xy 44.45 57.15)
 		)
 		(stroke
 			(width 0)
@@ -11957,7 +10282,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 60.96) (xy 74.93 60.96)
+			(xy 52.07 66.04) (xy 74.93 66.04)
 		)
 		(stroke
 			(width 0)
@@ -11966,7 +10291,7 @@
 		(uuid "fcf661ed-0fee-4066-9496-40e598efb23d")
 	)
 	(label "HALLV_{IN}"
-		(at 30.48 60.96 0)
+		(at 30.48 66.04 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -12106,7 +10431,7 @@
 		(uuid "2483039a-05d4-4a64-b048-0f0eb50c70e0")
 	)
 	(label "HALLW_{IN}"
-		(at 30.48 58.42 0)
+		(at 30.48 63.5 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -12196,7 +10521,7 @@
 		(uuid "5171612f-f0bd-422b-a685-b180f8ee6ad5")
 	)
 	(label "HALLW"
-		(at 68.58 58.42 0)
+		(at 68.58 63.5 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -12375,8 +10700,18 @@
 		)
 		(uuid "75a68b80-5cb2-4a2d-988e-7ddd1ace9942")
 	)
+	(label "TEMP_BRD2"
+		(at 74.93 55.88 180)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify right bottom)
+		)
+		(uuid "77b10b10-5feb-4df8-ad57-b99e4f0cf338")
+	)
 	(label "HALL_TEMP_{IN}"
-		(at 30.48 66.04 0)
+		(at 30.48 71.12 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -12385,7 +10720,7 @@
 		)
 		(uuid "78b8c28b-cfba-469b-90db-370a56d59d6e")
 	)
-	(label "TEMP_BRD"
+	(label "TEMP_BRD1"
 		(at 74.93 53.34 180)
 		(effects
 			(font
@@ -12436,7 +10771,7 @@
 		(uuid "9044fe2b-e9eb-4557-8f84-1b3d331b7ae8")
 	)
 	(label "HALLU_{IN}"
-		(at 30.48 63.5 0)
+		(at 30.48 68.58 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -12486,7 +10821,7 @@
 		(uuid "a1cf52e3-ebb4-48d2-8bf9-31c8c419f4ba")
 	)
 	(label "HALLU"
-		(at 68.58 63.5 0)
+		(at 68.58 68.58 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -12544,6 +10879,16 @@
 			(justify right bottom)
 		)
 		(uuid "b5a57728-8ee3-44ea-a7ce-46416e676c59")
+	)
+	(label "TEMP_BRD3"
+		(at 74.93 58.42 180)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify right bottom)
+		)
+		(uuid "bb235227-4aef-4ee7-8708-d5f1556c0a66")
 	)
 	(label "PHASEB"
 		(at 194.31 58.42 0)
@@ -12606,7 +10951,7 @@
 		(uuid "ca9f5ef1-1206-4d6b-b061-633a3b58ba17")
 	)
 	(label "HALLV"
-		(at 68.58 60.96 0)
+		(at 68.58 66.04 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -12666,7 +11011,7 @@
 		(uuid "eaccbdb4-7447-45b0-87d2-6c256ef924df")
 	)
 	(label "HALL_TEMP"
-		(at 68.58 66.04 0)
+		(at 68.58 71.12 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -12776,7 +11121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6ca3f1")
-		(property "Reference" "C123"
+		(property "Reference" "C124"
 			(at 158.75 24.384 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12840,7 +11185,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C123")
+					(reference "C124")
 					(unit 1)
 				)
 			)
@@ -12942,7 +11287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06921243-0db1-4474-b469-495c35f58106")
-		(property "Reference" "#PWR0149"
+		(property "Reference" "#PWR0151"
 			(at 107.95 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -13002,7 +11347,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0149")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -13010,7 +11355,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 49.53 63.5 270)
+		(at 49.53 68.58 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13020,8 +11365,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "071a7f0e-98d3-4ce8-acc6-86145e719fd1")
-		(property "Reference" "R110"
-			(at 49.53 62.611 90)
+		(property "Reference" "R111"
+			(at 49.53 67.691 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -13032,7 +11377,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 49.53 63.5 90)
+			(at 49.53 68.58 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -13042,7 +11387,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 49.53 63.5 0)
+			(at 49.53 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13053,7 +11398,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 63.5 0)
+			(at 49.53 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13064,7 +11409,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 49.53 63.5 0)
+			(at 49.53 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13083,7 +11428,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R110")
+					(reference "R111")
 					(unit 1)
 				)
 			)
@@ -13101,7 +11446,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "081f3ec1-47aa-401d-82ff-5a274e9f36a8")
-		(property "Reference" "C109"
+		(property "Reference" "C110"
 			(at 58.801 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -13165,7 +11510,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C109")
+					(reference "C110")
 					(unit 1)
 				)
 			)
@@ -13182,7 +11527,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0af038e5-4b46-4fb5-bb25-58048a0a6db4")
-		(property "Reference" "#PWR0157"
+		(property "Reference" "#PWR0159"
 			(at 154.94 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -13242,7 +11587,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0157")
+					(reference "#PWR0159")
 					(unit 1)
 				)
 			)
@@ -13259,7 +11604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d30b62b-0571-42aa-809b-ffd99a53e916")
-		(property "Reference" "#PWR0132"
+		(property "Reference" "#PWR0134"
 			(at 60.96 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13319,7 +11664,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0132")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -13336,7 +11681,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "118eeb56-5957-456b-977a-99d6aba17b43")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR0129"
 			(at 55.88 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -13396,7 +11741,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0127")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -13413,7 +11758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "134ea3c4-8d01-4367-b5a8-6efe30f95325")
-		(property "Reference" "C120"
+		(property "Reference" "C121"
 			(at 106.934 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -13477,7 +11822,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C120")
+					(reference "C121")
 					(unit 1)
 				)
 			)
@@ -13494,7 +11839,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13a1db6e-42df-4427-ba54-e4018770d1cd")
-		(property "Reference" "#PWR0159"
+		(property "Reference" "#PWR0163"
 			(at 161.29 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -13554,7 +11899,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0159")
+					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -13651,7 +11996,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
-		(at 25.4 66.04 180)
+		(at 25.4 71.12 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13661,7 +12006,7 @@
 		(dnp no)
 		(uuid "1a15d33a-ee4d-4258-ae31-4c972ed4714c")
 		(property "Reference" "J101"
-			(at 27.686 73.66 0)
+			(at 27.686 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13672,7 +12017,7 @@
 			)
 		)
 		(property "Value" "HALL/ENCODER"
-			(at 22.86 57.404 90)
+			(at 22.86 62.484 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13683,7 +12028,7 @@
 			)
 		)
 		(property "Footprint" "Bluesat:BM06B-PASS"
-			(at 25.4 66.04 0)
+			(at 25.4 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13694,7 +12039,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 66.04 0)
+			(at 25.4 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13705,7 +12050,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 25.4 66.04 0)
+			(at 25.4 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13753,7 +12098,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bb8160a-6dbb-4e58-b3d1-86324fe54761")
-		(property "Reference" "C103"
+		(property "Reference" "C104"
 			(at 38.354 182.88 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -13817,7 +12162,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C103")
+					(reference "C104")
 					(unit 1)
 				)
 			)
@@ -13835,7 +12180,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ea4bce9-60e5-421b-af60-a0bf656dec27")
-		(property "Reference" "C119"
+		(property "Reference" "C120"
 			(at 96.901 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -13899,7 +12244,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C119")
+					(reference "C120")
 					(unit 1)
 				)
 			)
@@ -13907,7 +12252,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
-		(at 31.75 76.2 90)
+		(at 31.75 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13917,7 +12262,7 @@
 		(dnp no)
 		(uuid "2023ba08-0d84-4b6e-9dcf-5b447ffb0a27")
 		(property "Reference" "F101"
-			(at 25.654 75.946 90)
+			(at 25.654 81.026 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13928,7 +12273,7 @@
 			)
 		)
 		(property "Value" "BSMD1206C-1100T"
-			(at 11.684 77.724 90)
+			(at 11.684 82.804 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13939,7 +12284,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 31.75 76.2 0)
+			(at 31.75 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13950,7 +12295,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 76.2 0)
+			(at 31.75 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13961,7 +12306,7 @@
 			)
 		)
 		(property "Description" "Fuse, small symbol"
-			(at 31.75 76.2 0)
+			(at 31.75 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13988,7 +12333,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 67.31 74.93 0)
+		(at 67.31 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13997,8 +12342,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2185192d-a793-4c7d-b732-1fc4461c2a07")
-		(property "Reference" "#PWR0135"
-			(at 67.31 81.28 0)
+		(property "Reference" "#PWR0137"
+			(at 67.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14009,7 +12354,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 70.866 76.962 0)
+			(at 70.866 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14019,7 +12364,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 74.93 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14030,7 +12375,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 74.93 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14041,7 +12386,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 67.31 74.93 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14057,7 +12402,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0135")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
@@ -14074,7 +12419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "231d2342-d9dc-4179-9558-b363b234145f")
-		(property "Reference" "#PWR0143"
+		(property "Reference" "#PWR0145"
 			(at 93.98 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -14134,7 +12479,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0143")
+					(reference "#PWR0145")
 					(unit 1)
 				)
 			)
@@ -14151,7 +12496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26ba9546-e999-4a3e-944b-f3d34002069b")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR0126"
 			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -14212,7 +12557,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0124")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -14229,7 +12574,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2795e77e-aff9-4267-abe7-57c31ab0087d")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR0156"
 			(at 128.27 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -14289,7 +12634,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0154")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -14306,7 +12651,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2995a17b-1fef-4a8e-be23-1d5cd030988d")
-		(property "Reference" "#PWR0155"
+		(property "Reference" "#PWR0157"
 			(at 128.27 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -14366,7 +12711,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0155")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -14383,7 +12728,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d2b0dae-2736-427d-8c41-d35cad54e069")
-		(property "Reference" "#PWR0140"
+		(property "Reference" "#PWR0142"
 			(at 82.55 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -14443,7 +12788,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0140")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -14528,7 +12873,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 49.53 66.04 270)
+		(at 49.53 71.12 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14538,8 +12883,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35ee5731-a63b-4eba-9c79-71be3c55fcac")
-		(property "Reference" "R111"
-			(at 49.53 65.151 90)
+		(property "Reference" "R112"
+			(at 49.53 70.231 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -14550,7 +12895,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 49.53 66.04 90)
+			(at 49.53 71.12 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -14560,7 +12905,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 49.53 66.04 0)
+			(at 49.53 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14571,7 +12916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 66.04 0)
+			(at 49.53 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14582,7 +12927,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 49.53 66.04 0)
+			(at 49.53 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14601,7 +12946,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R111")
+					(reference "R112")
 					(unit 1)
 				)
 			)
@@ -14618,7 +12963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f4ed521-764e-41e6-ac44-af75f9edbbe1")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR0114"
 			(at 39.37 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -14678,7 +13023,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0112")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -14686,7 +13031,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 44.45 54.61 0)
+		(at 44.45 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14696,8 +13041,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "400d59b3-6c58-4afa-ad0d-a015cbebb1f0")
-		(property "Reference" "R106"
-			(at 43.561 54.61 90)
+		(property "Reference" "R107"
+			(at 43.561 59.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -14708,7 +13053,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 44.45 54.61 90)
+			(at 44.45 59.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -14718,7 +13063,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 44.45 54.61 0)
+			(at 44.45 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14729,7 +13074,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 54.61 0)
+			(at 44.45 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14740,7 +13085,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 44.45 54.61 0)
+			(at 44.45 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14759,7 +13104,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R106")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -14852,7 +13197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "468861af-a552-4466-a7c2-c5ffd5a28d6b")
-		(property "Reference" "#PWR0137"
+		(property "Reference" "#PWR0139"
 			(at 68.58 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -14912,7 +13257,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0137")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 			)
@@ -14929,7 +13274,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4691a1f4-787e-4e5b-8732-d364e40e2428")
-		(property "Reference" "#PWR0150"
+		(property "Reference" "#PWR0152"
 			(at 115.57 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -14989,7 +13334,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0150")
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -14997,7 +13342,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 45.72 68.58 0)
+		(at 31.75 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15005,9 +13350,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "481199ef-4790-4ffc-931b-005ef0f4c339")
-		(property "Reference" "#PWR0118"
-			(at 45.72 72.39 0)
+		(uuid "46b4c5f8-3928-4ab1-bd89-1fffd0408557")
+		(property "Reference" "#PWR0109"
+			(at 31.75 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15018,7 +13363,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 48.26 67.818 0)
+			(at 35.052 29.972 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15028,7 +13373,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 68.58 0)
+			(at 31.75 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15039,7 +13384,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 68.58 0)
+			(at 31.75 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15050,7 +13395,84 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 45.72 68.58 0)
+			(at 31.75 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "049729d0-1411-4474-aaf4-21ee3c4a849b")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 45.72 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "481199ef-4790-4ffc-931b-005ef0f4c339")
+		(property "Reference" "#PWR0120"
+			(at 45.72 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 48.26 72.898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 45.72 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15066,7 +13488,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0118")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -15084,7 +13506,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c398105-4e38-4378-8b22-932697f27ae3")
-		(property "Reference" "C116"
+		(property "Reference" "C117"
 			(at 80.391 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15148,7 +13570,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C116")
+					(reference "C117")
 					(unit 1)
 				)
 			)
@@ -15418,7 +13840,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "513b81d4-2578-4016-a896-51cdc16594d3")
-		(property "Reference" "#PWR0142"
+		(property "Reference" "#PWR0144"
 			(at 93.98 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -15478,7 +13900,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0142")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -15486,7 +13908,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 49.53 60.96 270)
+		(at 49.53 66.04 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15496,8 +13918,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51de4ea2-d3ef-4f76-b15e-73d45bafe514")
-		(property "Reference" "R109"
-			(at 49.53 60.071 90)
+		(property "Reference" "R110"
+			(at 49.53 65.151 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -15508,7 +13930,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 49.53 60.96 90)
+			(at 49.53 66.04 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -15518,7 +13940,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 49.53 60.96 0)
+			(at 49.53 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15529,7 +13951,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 60.96 0)
+			(at 49.53 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15540,7 +13962,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 49.53 60.96 0)
+			(at 49.53 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15559,7 +13981,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R109")
+					(reference "R110")
 					(unit 1)
 				)
 			)
@@ -15667,7 +14089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53824c76-f620-4dd2-ac6b-f837aa2f00e6")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR0133"
 			(at 58.42 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -15727,7 +14149,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0131")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -15834,7 +14256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55763e28-285d-4c4e-9c1c-f8b7c97b1267")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR0125"
 			(at 53.34 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15895,7 +14317,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0123")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -15913,7 +14335,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56879344-040c-49fa-b96c-b4c1314c0779")
-		(property "Reference" "C112"
+		(property "Reference" "C114"
 			(at 66.421 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15977,7 +14399,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C112")
+					(reference "C114")
 					(unit 1)
 				)
 			)
@@ -15994,7 +14416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5733a6b1-c399-4b5e-bdb5-2afbfb87e4d2")
-		(property "Reference" "#PWR0152"
+		(property "Reference" "#PWR0154"
 			(at 119.38 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -16054,7 +14476,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0152")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -16071,7 +14493,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "575d354e-bee6-49e4-83af-e96217f87537")
-		(property "Reference" "#PWR0148"
+		(property "Reference" "#PWR0150"
 			(at 107.95 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -16131,7 +14553,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0148")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -16148,7 +14570,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a1edbc2-9c35-433e-a1fa-258b5aea544b")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR0123"
 			(at 50.8 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -16208,7 +14630,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0121")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -16225,7 +14647,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e54bfee-7a66-4659-b003-e8ee6e663027")
-		(property "Reference" "C121"
+		(property "Reference" "C122"
 			(at 118.364 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16289,7 +14711,84 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C121")
+					(reference "C122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 31.75 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ffc4ba6-0ae6-4975-8b04-6cd82a6f6032")
+		(property "Reference" "#PWR0166"
+			(at 31.75 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 35.052 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.75 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 31.75 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30ca554b-9fa5-4ac3-b5d2-2e55d451dc70")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "#PWR0166")
 					(unit 1)
 				)
 			)
@@ -16306,7 +14805,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60d74ec2-d0d9-455d-ae50-396814613acd")
-		(property "Reference" "#PWR0136"
+		(property "Reference" "#PWR0138"
 			(at 67.31 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -16366,7 +14865,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0136")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
@@ -16383,7 +14882,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62101a2e-87a4-494a-b014-eeaf2c2d3089")
-		(property "Reference" "#PWR0145"
+		(property "Reference" "#PWR0149"
 			(at 99.06 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -16443,7 +14942,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0145")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -16461,7 +14960,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6454513c-d0bd-4f9b-97f7-9b065fb5057d")
-		(property "Reference" "R113"
+		(property "Reference" "R114"
 			(at 56.261 121.92 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16524,7 +15023,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R113")
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -16541,7 +15040,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69e325a6-5503-45e5-b1c9-aef25a425a3c")
-		(property "Reference" "#PWR0156"
+		(property "Reference" "#PWR0158"
 			(at 149.86 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16601,7 +15100,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0156")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -16609,7 +15108,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 74.93 0)
+		(at 41.91 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16618,8 +15117,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a276973-e9ef-4b88-8930-fe969044838e")
-		(property "Reference" "#PWR0113"
-			(at 41.91 81.28 0)
+		(property "Reference" "#PWR0115"
+			(at 41.91 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16630,7 +15129,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.466 76.962 0)
+			(at 45.466 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16640,7 +15139,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 74.93 0)
+			(at 41.91 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16651,7 +15150,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 74.93 0)
+			(at 41.91 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16662,7 +15161,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 74.93 0)
+			(at 41.91 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16678,7 +15177,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0113")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -16695,7 +15194,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ab475a4-1493-49f4-8bf0-640f5740f830")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR0117"
 			(at 43.18 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -16755,7 +15254,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0115")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -16763,7 +15262,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:C_CompactV")
-		(at 21.59 41.91 0)
+		(at 22.86 17.78 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16773,7 +15272,7 @@
 		(dnp no)
 		(uuid "6cf09882-5c0e-431f-a098-c81b740df639")
 		(property "Reference" "C101"
-			(at 20.574 41.148 90)
+			(at 23.622 16.764 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -16784,7 +15283,7 @@
 			)
 		)
 		(property "Value" "220n"
-			(at 22.606 41.148 90)
+			(at 23.622 18.796 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -16795,7 +15294,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 21.59 41.91 90)
+			(at 22.86 17.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16806,7 +15305,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 41.91 90)
+			(at 22.86 17.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16817,7 +15316,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, compact symbol"
-			(at 21.59 41.91 0)
+			(at 22.86 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16853,7 +15352,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d6c1531-4697-4728-a948-95d4775086a2")
-		(property "Reference" "C105"
+		(property "Reference" "C106"
 			(at 54.864 150.368 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16917,7 +15416,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C105")
+					(reference "C106")
 					(unit 1)
 				)
 			)
@@ -17011,7 +15510,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73435987-82ba-444a-bc2e-50d944067869")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0103"
 			(at 19.05 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -17071,7 +15570,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0101")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -17089,7 +15588,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73bcab1e-45ca-4b62-a19a-33115a3cf3ab")
-		(property "Reference" "R107"
+		(property "Reference" "R108"
 			(at 47.371 151.13 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17152,7 +15651,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R107")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -17169,7 +15668,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7465239d-a7a1-4ab6-a84e-02cfe9fcf4b7")
-		(property "Reference" "R118"
+		(property "Reference" "R119"
 			(at 70.358 96.774 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17232,7 +15731,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R118")
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -17249,7 +15748,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7696bea7-2308-4c99-94c6-173949cca5d3")
-		(property "Reference" "C108"
+		(property "Reference" "C109"
 			(at 59.182 51.816 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17313,7 +15812,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C108")
+					(reference "C109")
 					(unit 1)
 				)
 			)
@@ -17341,7 +15840,7 @@
 				)
 			)
 		)
-		(property "Value" "STM32G474_VESC"
+		(property "Value" "STM32G474_BESC"
 			(at 31.75 171.196 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17588,7 +16087,7 @@
 	)
 	(symbol
 		(lib_id "Device:Thermistor")
-		(at 26.67 41.91 0)
+		(at 22.86 22.86 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17596,10 +16095,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "77a79bbd-6e56-4a4d-992c-55c8e69d5268")
 		(property "Reference" "TH101"
-			(at 30.48 40.6399 0)
+			(at 20.066 26.416 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17610,7 +16108,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 30.48 43.1799 0)
+			(at 20.066 28.956 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17621,7 +16119,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 26.67 41.91 0)
+			(at 22.86 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17632,7 +16130,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 41.91 0)
+			(at 22.86 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17643,7 +16141,7 @@
 			)
 		)
 		(property "Description" "Temperature dependent resistor"
-			(at 26.67 41.91 0)
+			(at 22.86 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17679,7 +16177,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77a96935-7ffe-4b7b-a2c3-940abba5c181")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR0116"
 			(at 43.18 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17739,7 +16237,88 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0114")
+					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Bluesat:C_CompactV")
+		(at 22.86 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77dd4358-13ca-48c4-a6a6-ccb42a83dd8b")
+		(property "Reference" "C102"
+			(at 23.622 30.734 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220n"
+			(at 23.622 32.766 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 22.86 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, compact symbol"
+			(at 22.86 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "068cf8dd-eadc-4e87-b001-90224b684639")
+		)
+		(pin "2"
+			(uuid "13599778-bf10-4283-8335-6447d6b148d8")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "C102")
 					(unit 1)
 				)
 			)
@@ -17913,7 +16492,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b14197b-1c25-4412-a624-65e3ffa21a6a")
-		(property "Reference" "C113"
+		(property "Reference" "C112"
 			(at 63.5 35.052 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17977,7 +16556,88 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C113")
+					(reference "C112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Bluesat:R_CompactV")
+		(at 31.75 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c6595b5-4d42-4490-af0d-fdadfc0880d5")
+		(property "Reference" "R103"
+			(at 30.861 34.29 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "2k2"
+			(at 31.75 34.29 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 31.75 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, compact symbol"
+			(at 31.75 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1f37d8d-28e5-450f-8ed1-278235a1ce6e")
+		)
+		(pin "2"
+			(uuid "e620d6af-0588-4363-9154-16737a5d5406")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -17994,7 +16654,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7dbfa876-d1c7-4ce5-bd69-8b535ab4b56e")
-		(property "Reference" "#PWR0160"
+		(property "Reference" "#PWR0161"
 			(at 160.02 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -18054,7 +16714,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0160")
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -18071,7 +16731,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e892d05-4e89-4447-bea6-2ea7bc603377")
-		(property "Reference" "C104"
+		(property "Reference" "C105"
 			(at 46.482 180.086 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -18135,7 +16795,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C104")
+					(reference "C105")
 					(unit 1)
 				)
 			)
@@ -18143,7 +16803,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 44.45 27.94 0)
+		(at 60.96 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18152,8 +16812,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f36f514-74c6-478f-99e1-294a39858f0a")
-		(property "Reference" "#PWR0116"
-			(at 44.45 31.75 0)
+		(property "Reference" "#PWR0118"
+			(at 60.96 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18164,7 +16824,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 48.006 26.162 0)
+			(at 64.516 21.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18174,7 +16834,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 27.94 0)
+			(at 60.96 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18185,7 +16845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 27.94 0)
+			(at 60.96 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18196,7 +16856,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 44.45 27.94 0)
+			(at 60.96 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18212,7 +16872,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0116")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -18319,7 +16979,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 33.02 49.53 0)
+		(at 33.02 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18328,8 +16988,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80a42a72-b6a1-4d70-9c15-53bd949904df")
-		(property "Reference" "#PWR0109"
-			(at 33.02 53.34 0)
+		(property "Reference" "#PWR0111"
+			(at 33.02 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18340,7 +17000,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 36.068 47.752 0)
+			(at 36.068 52.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18350,7 +17010,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 49.53 0)
+			(at 33.02 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18361,7 +17021,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 49.53 0)
+			(at 33.02 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18372,7 +17032,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 33.02 49.53 0)
+			(at 33.02 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18388,7 +17048,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0109")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -18405,7 +17065,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82e8f450-2e96-47f0-965e-8852f2c8fd36")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR0130"
 			(at 55.88 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -18465,7 +17125,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0128")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -18473,7 +17133,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 31.75 78.74 0)
+		(at 31.75 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18482,8 +17142,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82f0c7e1-a3c9-488c-8a4e-31b3706ab524")
-		(property "Reference" "#PWR0108"
-			(at 31.75 85.09 0)
+		(property "Reference" "#PWR0110"
+			(at 31.75 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18494,7 +17154,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 27.94 80.772 0)
+			(at 27.94 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18504,7 +17164,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 78.74 0)
+			(at 31.75 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18515,7 +17175,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 78.74 0)
+			(at 31.75 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18526,7 +17186,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 78.74 0)
+			(at 31.75 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18542,7 +17202,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0108")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -18550,7 +17210,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Small")
-		(at 36.83 68.58 0)
+		(at 36.83 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18560,7 +17220,7 @@
 		(dnp no)
 		(uuid "84776176-dfaa-478a-b99c-2558fa10dfa0")
 		(property "Reference" "D101"
-			(at 36.83 70.866 0)
+			(at 36.83 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18570,7 +17230,7 @@
 			)
 		)
 		(property "Value" "SBR0560S1-7"
-			(at 36.576 72.644 0)
+			(at 36.576 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18580,7 +17240,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 36.83 68.58 90)
+			(at 36.83 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18591,7 +17251,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 68.58 90)
+			(at 36.83 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18602,7 +17262,7 @@
 			)
 		)
 		(property "Description" "Schottky diode, small symbol"
-			(at 36.83 68.58 0)
+			(at 36.83 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18638,7 +17298,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "87deab0a-90ee-4120-b7db-963c23b43e2f")
-		(property "Reference" "C122"
+		(property "Reference" "C123"
 			(at 156.464 140.208 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -18702,7 +17362,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C122")
+					(reference "C123")
 					(unit 1)
 				)
 			)
@@ -18795,7 +17455,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e4c381f-ff91-450d-b458-5cde570e81a3")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR0127"
 			(at 53.34 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -18855,14 +17515,13 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0125")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "STM32G474_VESC_1")
 		(lib_id "besc:STM32G474_VESC")
 		(at 91.44 85.09 0)
 		(unit 1)
@@ -18883,7 +17542,7 @@
 				)
 			)
 		)
-		(property "Value" "STM32G474_VESC"
+		(property "Value" "STM32G474_BESC"
 			(at 92.71 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19130,7 +17789,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:D_TVS_Quad_Compact")
-		(at 58.42 71.12 0)
+		(at 58.42 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19140,7 +17799,7 @@
 		(dnp no)
 		(uuid "8fae7f1c-158e-4d35-9bcf-9932dc13b879")
 		(property "Reference" "D103"
-			(at 48.768 71.628 0)
+			(at 48.768 76.708 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19151,7 +17810,7 @@
 			)
 		)
 		(property "Value" "DFN2510-10"
-			(at 42.418 73.152 0)
+			(at 42.418 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19162,7 +17821,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
-			(at 58.42 71.12 0)
+			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19173,7 +17832,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 71.12 0)
+			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19184,7 +17843,7 @@
 			)
 		)
 		(property "Description" "Quad bidirectional transient-voltage-suppression diode, compact symbol (suggested: TPAZ1143-04F)"
-			(at 58.674 58.42 0)
+			(at 58.674 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19244,7 +17903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90e9316a-b743-49e9-80fd-dfe27a7a531f")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR0164"
 			(at 167.64 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -19304,7 +17963,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0162")
+					(reference "#PWR0164")
 					(unit 1)
 				)
 			)
@@ -19322,7 +17981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9312b890-5ed4-4128-9fb6-7303715d8990")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR0119"
 			(at 44.45 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -19382,7 +18041,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0117")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -19399,7 +18058,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "976ecd41-a2f4-4329-9bb0-01f3e4eb649b")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR0128"
 			(at 54.61 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -19459,7 +18118,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0126")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -19467,7 +18126,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 49.53 58.42 270)
+		(at 49.53 63.5 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19477,8 +18136,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9887842e-82a0-4fbb-a979-597b828531d8")
-		(property "Reference" "R108"
-			(at 49.53 57.531 90)
+		(property "Reference" "R109"
+			(at 49.53 62.611 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -19489,7 +18148,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 49.53 58.42 90)
+			(at 49.53 63.5 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -19499,7 +18158,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 49.53 58.42 0)
+			(at 49.53 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19510,7 +18169,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 58.42 0)
+			(at 49.53 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19521,7 +18180,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 49.53 58.42 0)
+			(at 49.53 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19540,7 +18199,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R108")
+					(reference "R109")
 					(unit 1)
 				)
 			)
@@ -19557,7 +18216,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98c2e9e7-f9c7-4939-b19c-487945121b36")
-		(property "Reference" "#PWR0158"
+		(property "Reference" "#PWR0160"
 			(at 157.48 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -19617,7 +18276,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0158")
+					(reference "#PWR0160")
 					(unit 1)
 				)
 			)
@@ -19634,7 +18293,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9907e56c-ac22-40d0-ba14-8f102dbfa530")
-		(property "Reference" "#PWR0153"
+		(property "Reference" "#PWR0155"
 			(at 119.38 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -19694,7 +18353,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0153")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -19711,7 +18370,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c8751f3-b455-49d8-afec-cdcf8af3745f")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR0121"
 			(at 46.99 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -19771,7 +18430,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0119")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -19788,7 +18447,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a066ddee-6b2e-48f9-a2c5-13afda5380a8")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR0131"
 			(at 55.88 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -19848,7 +18507,88 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0129")
+					(reference "#PWR0131")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Thermistor")
+		(at 22.86 36.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5db9bd9-02a4-4b47-ad15-9b384d2ac4da")
+		(property "Reference" "TH102"
+			(at 20.066 40.386 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 20.066 42.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 22.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Temperature dependent resistor"
+			(at 22.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "86d3b3a7-a4b3-40bd-8768-da9eea7d767d")
+		)
+		(pin "1"
+			(uuid "963118f7-4a46-4061-86a2-469293b4b24c")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "TH102")
 					(unit 1)
 				)
 			)
@@ -19866,7 +18606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7e714d2-cd32-41e4-b239-2731006cf4b3")
-		(property "Reference" "C117"
+		(property "Reference" "C118"
 			(at 84.201 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -19930,7 +18670,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C117")
+					(reference "C118")
 					(unit 1)
 				)
 			)
@@ -19948,7 +18688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8cf2255-0b78-4b41-ace2-3bceaabc0725")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR0112"
 			(at 34.29 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -20008,7 +18748,88 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0110")
+					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Bluesat:R_CompactV")
+		(at 31.75 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9cb9734-60e8-449e-bc2f-fd92d1030962")
+		(property "Reference" "R120"
+			(at 30.861 48.26 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "2k2"
+			(at 31.75 48.26 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 31.75 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, compact symbol"
+			(at 31.75 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "891fccf2-e28d-4c82-a1ed-5f0555663413")
+		)
+		(pin "2"
+			(uuid "98ce9c7c-0fd2-45b5-8db8-d3c64f06024b")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -20105,7 +18926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af50013a-995d-40b9-843d-a07b7a2f6dd3")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR0136"
 			(at 66.04 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -20166,7 +18987,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0134")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
@@ -20274,7 +19095,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 40.64 54.61 0)
+		(at 40.64 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20284,8 +19105,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2fe01be-ee21-4f14-ac54-071a6050f0b5")
-		(property "Reference" "R105"
-			(at 39.751 54.61 90)
+		(property "Reference" "R106"
+			(at 39.751 59.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -20296,7 +19117,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 40.64 54.61 90)
+			(at 40.64 59.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -20306,7 +19127,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 40.64 54.61 0)
+			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20317,7 +19138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 54.61 0)
+			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20328,7 +19149,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 40.64 54.61 0)
+			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20347,7 +19168,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R105")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -20364,7 +19185,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b453667e-017f-4511-ba89-b89be8499a6f")
-		(property "Reference" "#PWR0122"
+		(property "Reference" "#PWR0124"
 			(at 52.07 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -20424,7 +19245,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0122")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -20441,7 +19262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4f0d32d-23cc-4c21-a9fa-a5f373a76467")
-		(property "Reference" "R116"
+		(property "Reference" "R117"
 			(at 69.1515 50.6095 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -20504,7 +19325,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R116")
+					(reference "R117")
 					(unit 1)
 				)
 			)
@@ -20521,7 +19342,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5876f6e-3287-4f1c-99a1-1411587ebe42")
-		(property "Reference" "#PWR0144"
+		(property "Reference" "#PWR0148"
 			(at 99.06 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -20581,7 +19402,84 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0144")
+					(reference "#PWR0148")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 17.78 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b589ce8f-2c0f-470c-beb1-99e779888bc1")
+		(property "Reference" "#PWR0102"
+			(at 17.78 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 14.224 38.862 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 17.78 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 17.78 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a705b4ef-1f66-4913-b84a-75f88537ceb3")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -20688,7 +19586,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbcd22e6-89fb-4860-b47e-bc836785f539")
-		(property "Reference" "C115"
+		(property "Reference" "C116"
 			(at 76.581 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -20752,7 +19650,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C115")
+					(reference "C116")
 					(unit 1)
 				)
 			)
@@ -20769,7 +19667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c47ece53-98c0-4512-88ae-ca36e64bea35")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR0135"
 			(at 63.5 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -20829,7 +19727,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0133")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 			)
@@ -20846,7 +19744,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c51bd345-4e4c-4c1d-8a01-4316ab970d21")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR0105"
 			(at 21.59 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -20906,7 +19804,165 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0103")
+					(reference "#PWR0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 17.78 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c692073e-7a6d-45ac-9995-e6cc48c51f68")
+		(property "Reference" "#PWR0165"
+			(at 17.78 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 14.224 52.832 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 17.78 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 17.78 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39bd84c1-24f7-4ffb-94d5-4ee7de2c0e1a")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "#PWR0165")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Thermistor")
+		(at 22.86 50.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7658186-12f4-4d00-a9fb-665a4a3d3d6f")
+		(property "Reference" "TH103"
+			(at 20.066 54.356 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 20.066 56.896 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 22.86 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Temperature dependent resistor"
+			(at 22.86 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "340c9df1-76c6-4067-806c-9a75718397b8")
+		)
+		(pin "1"
+			(uuid "59672f75-b24a-4b46-a650-a70dba1e4bfd")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "TH103")
 					(unit 1)
 				)
 			)
@@ -20924,7 +19980,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb6d1015-9c04-4e01-a32e-ea6e54f838fb")
-		(property "Reference" "R115"
+		(property "Reference" "R116"
 			(at 60.071 33.02 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -20987,7 +20043,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R115")
+					(reference "R116")
 					(unit 1)
 				)
 			)
@@ -21005,7 +20061,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cccf0b14-288f-4b57-a4e5-b5a33d5972e2")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0106"
 			(at 22.86 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -21065,7 +20121,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0104")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -21083,7 +20139,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "cd3f12a0-50a8-4762-b472-49126b4c7a17")
-		(property "Reference" "R114"
+		(property "Reference" "R115"
 			(at 60.579 121.92 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -21146,7 +20202,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R114")
+					(reference "R115")
 					(unit 1)
 				)
 			)
@@ -21164,7 +20220,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0e602fc-3407-4095-b201-9ef619ae3971")
-		(property "Reference" "C114"
+		(property "Reference" "C115"
 			(at 70.231 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -21228,7 +20284,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C114")
+					(reference "C115")
 					(unit 1)
 				)
 			)
@@ -21236,7 +20292,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 26.67 48.26 0)
+		(at 17.78 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21245,8 +20301,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4e480d0-a99e-460b-859f-7eb4707e5d96")
-		(property "Reference" "#PWR0106"
-			(at 26.67 54.61 0)
+		(property "Reference" "#PWR0101"
+			(at 17.78 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21257,7 +20313,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 23.114 50.292 0)
+			(at 14.224 24.892 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21267,7 +20323,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 26.67 48.26 0)
+			(at 17.78 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21278,7 +20334,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 48.26 0)
+			(at 17.78 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21289,7 +20345,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 26.67 48.26 0)
+			(at 17.78 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21305,7 +20361,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0106")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -21313,7 +20369,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:C_CompactV")
-		(at 41.91 71.12 0)
+		(at 41.91 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21322,8 +20378,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5017351-6f21-44b1-8775-ff111d808f42")
-		(property "Reference" "C102"
-			(at 37.592 69.596 0)
+		(property "Reference" "C103"
+			(at 37.592 74.676 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -21334,7 +20390,7 @@
 			)
 		)
 		(property "Value" "2u2"
-			(at 42.164 69.596 0)
+			(at 42.164 74.676 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -21345,7 +20401,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 41.91 71.12 90)
+			(at 41.91 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21356,7 +20412,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 71.12 90)
+			(at 41.91 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21367,7 +20423,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, compact symbol"
-			(at 41.91 71.12 0)
+			(at 41.91 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21386,7 +20442,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C102")
+					(reference "C103")
 					(unit 1)
 				)
 			)
@@ -21500,7 +20556,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d94f5764-27dc-4673-b3e2-36d555eb16d4")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR0122"
 			(at 48.26 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -21560,7 +20616,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0120")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -21577,7 +20633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbdfcfe1-5607-4956-8fce-20c36b049eb9")
-		(property "Reference" "#PWR0139"
+		(property "Reference" "#PWR0141"
 			(at 77.47 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -21637,7 +20693,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0139")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -21645,7 +20701,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 54.61 29.21 90)
+		(at 60.96 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21654,8 +20710,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc441894-aa23-4caa-a93f-0bc5197db498")
-		(property "Reference" "R112"
-			(at 54.61 26.924 90)
+		(property "Reference" "R113"
+			(at 63.246 25.4 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -21666,7 +20722,7 @@
 			)
 		)
 		(property "Value" "220k"
-			(at 54.61 29.21 90)
+			(at 60.96 25.4 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -21676,7 +20732,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 54.61 29.21 0)
+			(at 60.96 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21687,7 +20743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 29.21 0)
+			(at 60.96 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21698,7 +20754,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 54.61 29.21 0)
+			(at 60.96 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21717,7 +20773,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R112")
+					(reference "R113")
 					(unit 1)
 				)
 			)
@@ -21734,7 +20790,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd4e5936-f0ee-48da-972f-2748ca5b7a07")
-		(property "Reference" "#PWR0161"
+		(property "Reference" "#PWR0162"
 			(at 160.02 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -21794,7 +20850,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0161")
+					(reference "#PWR0162")
 					(unit 1)
 				)
 			)
@@ -21811,7 +20867,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df234992-849f-4079-9203-5725e1c6b270")
-		(property "Reference" "#PWR0138"
+		(property "Reference" "#PWR0140"
 			(at 77.47 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -21871,7 +20927,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0138")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 			)
@@ -21879,7 +20935,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 26.67 27.94 0)
+		(at 31.75 17.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21888,8 +20944,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dfad5a21-f41c-4658-82f6-9acf580a5aa5")
-		(property "Reference" "#PWR0105"
-			(at 26.67 31.75 0)
+		(property "Reference" "#PWR0108"
+			(at 31.75 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21900,7 +20956,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 29.972 26.162 0)
+			(at 35.052 16.002 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21910,7 +20966,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 26.67 27.94 0)
+			(at 31.75 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21921,7 +20977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 27.94 0)
+			(at 31.75 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21932,7 +20988,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 26.67 27.94 0)
+			(at 31.75 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21948,7 +21004,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0105")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -21966,7 +21022,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1bf0196-645b-406c-a623-b51f6a719ac2")
-		(property "Reference" "C110"
+		(property "Reference" "C111"
 			(at 62.611 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -22030,7 +21086,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C110")
+					(reference "C111")
 					(unit 1)
 				)
 			)
@@ -22038,7 +21094,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 26.67 30.48 0)
+		(at 31.75 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22049,7 +21105,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2293a82-4ab2-4e88-87a6-3b6e8e56121b")
 		(property "Reference" "R102"
-			(at 25.781 30.48 90)
+			(at 30.861 20.32 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -22060,7 +21116,7 @@
 			)
 		)
 		(property "Value" "2k2"
-			(at 26.67 30.48 90)
+			(at 31.75 20.32 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -22070,7 +21126,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 26.67 30.48 0)
+			(at 31.75 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22081,7 +21137,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 30.48 0)
+			(at 31.75 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22092,7 +21148,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 26.67 30.48 0)
+			(at 31.75 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22128,7 +21184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e38e6aac-fa01-42a6-8fef-a8f9a7fc9fac")
-		(property "Reference" "#PWR0151"
+		(property "Reference" "#PWR0153"
 			(at 115.57 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -22188,7 +21244,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0151")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -22206,7 +21262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e816d160-ae65-4570-9226-56229997bee8")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0104"
 			(at 19.05 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -22266,7 +21322,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0102")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -22284,7 +21340,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e849e577-5907-413a-b240-f6d056d8d954")
-		(property "Reference" "C107"
+		(property "Reference" "C108"
 			(at 59.182 42.291 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -22348,7 +21404,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C107")
+					(reference "C108")
 					(unit 1)
 				)
 			)
@@ -22366,7 +21422,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee94af03-e0a3-42e7-8653-078f3e946835")
-		(property "Reference" "C106"
+		(property "Reference" "C107"
 			(at 54.991 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -22430,7 +21486,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C106")
+					(reference "C107")
 					(unit 1)
 				)
 			)
@@ -22448,7 +21504,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f13de5d7-1d0b-4cd8-87ba-1d0bc0a62521")
-		(property "Reference" "C118"
+		(property "Reference" "C119"
 			(at 93.091 183.388 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -22512,7 +21568,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C118")
+					(reference "C119")
 					(unit 1)
 				)
 			)
@@ -22520,7 +21576,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 74.93 0)
+		(at 58.42 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22529,8 +21585,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1b3a03e-27e5-4d89-bc72-86638ad67e96")
-		(property "Reference" "#PWR0130"
-			(at 58.42 81.28 0)
+		(property "Reference" "#PWR0132"
+			(at 58.42 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22541,7 +21597,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 61.976 76.962 0)
+			(at 61.976 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22551,7 +21607,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 74.93 0)
+			(at 58.42 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22562,7 +21618,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 74.93 0)
+			(at 58.42 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22573,7 +21629,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 74.93 0)
+			(at 58.42 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22589,7 +21645,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0130")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -22606,7 +21662,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f2550104-1028-4e0f-9e68-2722072dddbe")
-		(property "Reference" "C124"
+		(property "Reference" "C125"
 			(at 166.37 24.638 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22670,7 +21726,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C124")
+					(reference "C125")
 					(unit 1)
 				)
 			)
@@ -22678,7 +21734,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 33.02 54.61 0)
+		(at 33.02 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22688,8 +21744,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2616f8a-faba-45c7-8152-66b3d60c9aef")
-		(property "Reference" "R103"
-			(at 32.131 54.61 90)
+		(property "Reference" "R104"
+			(at 32.131 59.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -22700,7 +21756,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 33.02 54.61 90)
+			(at 33.02 59.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -22710,7 +21766,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 33.02 54.61 0)
+			(at 33.02 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22721,7 +21777,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 54.61 0)
+			(at 33.02 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22732,7 +21788,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 33.02 54.61 0)
+			(at 33.02 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22751,7 +21807,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R103")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -22769,7 +21825,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4082bdc-a2b4-42f7-b87d-b74022d61f77")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR0113"
 			(at 34.29 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -22829,7 +21885,88 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0111")
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Bluesat:C_CompactV")
+		(at 22.86 45.72 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f51d4979-cbe0-42bd-9728-62b90dc04e4d")
+		(property "Reference" "C126"
+			(at 23.622 44.704 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220n"
+			(at 23.622 46.736 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 22.86 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, compact symbol"
+			(at 22.86 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24108ecd-1f99-4c07-b26d-f0fbf967af50")
+		)
+		(pin "2"
+			(uuid "cbb02528-75d5-4082-8d74-8360921d7e17")
+		)
+		(instances
+			(project "vesc2"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177"
+					(reference "C126")
 					(unit 1)
 				)
 			)
@@ -22846,7 +21983,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8119094-7afe-4b99-ae21-e331e174782d")
-		(property "Reference" "#PWR0141"
+		(property "Reference" "#PWR0143"
 			(at 82.55 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -22906,7 +22043,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "#PWR0141")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -23033,7 +22170,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb33d4af-a7db-4ac0-b736-a30ede6f23d4")
-		(property "Reference" "R117"
+		(property "Reference" "R118"
 			(at 68.326 142.748 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -23096,7 +22233,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R117")
+					(reference "R118")
 					(unit 1)
 				)
 			)
@@ -23209,7 +22346,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:C_CompactV")
-		(at 67.31 71.12 0)
+		(at 67.31 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23218,8 +22355,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc536e50-435c-453c-8b78-20d751cc661b")
-		(property "Reference" "C111"
-			(at 66.294 70.358 90)
+		(property "Reference" "C113"
+			(at 66.294 75.438 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -23230,7 +22367,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 68.199 70.358 90)
+			(at 68.199 75.438 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -23241,7 +22378,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 67.31 71.12 90)
+			(at 67.31 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23252,7 +22389,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 71.12 90)
+			(at 67.31 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23263,7 +22400,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, compact symbol"
-			(at 67.31 71.12 0)
+			(at 67.31 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23282,7 +22419,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "C111")
+					(reference "C113")
 					(unit 1)
 				)
 			)
@@ -23290,7 +22427,7 @@
 	)
 	(symbol
 		(lib_id "Bluesat:R_CompactV")
-		(at 36.83 54.61 0)
+		(at 36.83 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23300,8 +22437,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdc90d11-d529-445a-9ec4-e3e3550874b1")
-		(property "Reference" "R104"
-			(at 35.941 54.61 90)
+		(property "Reference" "R105"
+			(at 35.941 59.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -23312,7 +22449,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 36.83 54.61 90)
+			(at 36.83 59.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -23322,7 +22459,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 36.83 54.61 0)
+			(at 36.83 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23333,7 +22470,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 54.61 0)
+			(at 36.83 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23344,7 +22481,7 @@
 			)
 		)
 		(property "Description" "Resistor, compact symbol"
-			(at 36.83 54.61 0)
+			(at 36.83 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23363,7 +22500,7 @@
 		(instances
 			(project "vesc2"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177"
-					(reference "R104")
+					(reference "R105")
 					(unit 1)
 				)
 			)

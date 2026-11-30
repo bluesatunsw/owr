@@ -3,3 +3,7 @@
 (rule "Component edge clearance"
   (constraint edge_clearance (min 1.5mm))
   (condition "A.Type == 'Pad'"))
+
+(rule "Solid 0805 and up"
+  (constraint zone_connection solid)
+  (condition "A.memberOfFootprint('*:*_0805_*') || A.memberOfFootprint('*:*_1206_*') || A.memberOfFootprint('*:*_1210_*') || A.memberOfFootprint('*:*_2512_*') || A.memberOfFootprint('*:CP_Elec*')"))

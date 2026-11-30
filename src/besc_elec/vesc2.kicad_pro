@@ -78,38 +78,6 @@
       ],
       "drc_exclusions": [
         [
-          "copper_edge_clearance|55550000|102800000|56e894f3-f22b-491c-b44b-18ce8f559b8c|0e204e22-218e-47f1-acad-193559b5a134",
-          ""
-        ],
-        [
-          "copper_edge_clearance|55550000|72675000|56e894f3-f22b-491c-b44b-18ce8f559b8c|7c5da894-388a-41ba-9f57-5a99d26162a1",
-          ""
-        ],
-        [
-          "copper_edge_clearance|55550000|87075000|56e894f3-f22b-491c-b44b-18ce8f559b8c|9dbf1be5-1c6c-4fb3-a497-7e2139e9823b",
-          ""
-        ],
-        [
-          "copper_edge_clearance|55550000|96400000|56e894f3-f22b-491c-b44b-18ce8f559b8c|2856d53d-9b2c-4dbb-8244-a0d4f2a712b7",
-          ""
-        ],
-        [
-          "copper_edge_clearance|56130000|101310000|56e894f3-f22b-491c-b44b-18ce8f559b8c|dc41dbf3-dc30-40b4-8862-ec802b13a08b",
-          ""
-        ],
-        [
-          "copper_edge_clearance|56130000|102270000|56e894f3-f22b-491c-b44b-18ce8f559b8c|9eb1fa60-b710-485a-be6c-4cec0959e9f0",
-          ""
-        ],
-        [
-          "copper_edge_clearance|63900000|111750000|56e894f3-f22b-491c-b44b-18ce8f559b8c|2c4d1cb2-38ed-462d-a0bb-2f85b88ed76c",
-          ""
-        ],
-        [
-          "copper_edge_clearance|82300000|111750000|56e894f3-f22b-491c-b44b-18ce8f559b8c|c9bd89b4-3155-4c9b-b3bd-70284fe6e112",
-          ""
-        ],
-        [
           "starved_thermal|58500000|84392498|f8f37209-2462-43ac-946c-d3cc1ab87a07|bf45ba52-2a0a-4381-8dd1-b97470126822|B.Cu",
           ""
         ],

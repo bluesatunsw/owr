@@ -60,11 +60,11 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.1,
+          "min_clearance": 0.3,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 2,
+          "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -102,23 +102,39 @@
           ""
         ],
         [
-          "copper_edge_clearance|56315000|80095000|56e894f3-f22b-491c-b44b-18ce8f559b8c|2d60e2cb-5600-4c5f-aaea-b7be98dfc0ef",
+          "copper_edge_clearance|63900000|111750000|56e894f3-f22b-491c-b44b-18ce8f559b8c|2c4d1cb2-38ed-462d-a0bb-2f85b88ed76c",
           ""
         ],
         [
-          "copper_edge_clearance|56315000|81115000|56e894f3-f22b-491c-b44b-18ce8f559b8c|e44791eb-c76c-46e3-bff4-1db10795baed",
+          "copper_edge_clearance|82300000|111750000|56e894f3-f22b-491c-b44b-18ce8f559b8c|c9bd89b4-3155-4c9b-b3bd-70284fe6e112",
           ""
         ],
         [
-          "copper_edge_clearance|90800000|40000000|56e894f3-f22b-491c-b44b-18ce8f559b8c|dfe707f5-ad4b-4516-b0b3-d574d0c4a2d0",
+          "starved_thermal|58500000|84392498|f8f37209-2462-43ac-946c-d3cc1ab87a07|bf45ba52-2a0a-4381-8dd1-b97470126822|B.Cu",
           ""
         ],
         [
-          "courtyards_overlap|61634280|47005000|5d270be8-0b95-445f-be9b-9786ff35b534|643c5c78-c6a9-408f-8995-71962a534f42",
+          "starved_thermal|70400000|78975000|f8f37209-2462-43ac-946c-d3cc1ab87a07|de91480d-5da3-4d97-8b20-745d109b7a01|B.Cu",
           ""
         ],
         [
-          "courtyards_overlap|76095000|47392716|643c5c78-c6a9-408f-8995-71962a534f42|e6d01408-b02b-4596-979f-bbe719a03451",
+          "starved_thermal|71700000|93925000|f8f37209-2462-43ac-946c-d3cc1ab87a07|147da8ae-786d-4409-9e10-60bc4f796000|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|74970000|91405069|f8f37209-2462-43ac-946c-d3cc1ab87a07|ef59c363-b6fc-46ca-ab62-5a1c39572b5b|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|75600000|76275000|f8f37209-2462-43ac-946c-d3cc1ab87a07|814d94eb-21aa-43e7-8937-859da133d11d|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|83895000|88980069|f8f37209-2462-43ac-946c-d3cc1ab87a07|1a037fb4-a5d3-48d3-8351-4728a6d5c8e0|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|87985000|80327500|f8f37209-2462-43ac-946c-d3cc1ab87a07|5fb86eea-e50d-445c-8442-ea40d5b0c5ff|B.Cu",
           ""
         ]
       ],

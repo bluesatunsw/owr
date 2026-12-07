@@ -2268,7 +2268,7 @@
 	)
 	(hierarchical_label "L2"
 		(shape input)
-		(at 158.75 76.2 0)
+		(at 158.75 81.28 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2301,7 +2301,7 @@
 	)
 	(hierarchical_label "H2"
 		(shape input)
-		(at 158.75 78.74 0)
+		(at 158.75 83.82 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2323,7 +2323,7 @@
 	)
 	(hierarchical_label "L1"
 		(shape input)
-		(at 158.75 81.28 0)
+		(at 158.75 76.2 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2378,7 +2378,7 @@
 	)
 	(hierarchical_label "H1"
 		(shape input)
-		(at 158.75 83.82 0)
+		(at 158.75 78.74 0)
 		(effects
 			(font
 				(size 1.524 1.524)

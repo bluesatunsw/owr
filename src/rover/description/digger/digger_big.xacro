@@ -20,7 +20,7 @@
 
     <link name="bucket_base">
         <visual>
-            <origin xyz="${chassis_length}/2 0 0"/>
+            <origin xyz="${chassis_length/2} 0 0"/>
             <geometry>
                 <box size="${bucket_base_depth + 0.065} ${bucket_base_width} ${bucket_base_depth}"/>
             </geometry>

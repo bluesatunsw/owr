@@ -2448,7 +2448,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29813024-5218-4d5f-850c-a8c25386a571")
-		(property "Reference" "R301"
+		(property "Reference" "R302"
 			(at 223.52 78.486 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2510,7 +2510,7 @@
 		(instances
 			(project "main_power_module"
 				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f"
-					(reference "R301")
+					(reference "R302")
 					(unit 1)
 				)
 			)
@@ -2528,7 +2528,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48931c96-443c-4633-864a-856227564351")
-		(property "Reference" "#PWR0303"
+		(property "Reference" "#PWR0304"
 			(at 217.17 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2588,7 +2588,7 @@
 		(instances
 			(project "main_power_module"
 				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f"
-					(reference "#PWR0303")
+					(reference "#PWR0304")
 					(unit 1)
 				)
 			)
@@ -2765,7 +2765,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f91fbec-23bd-4a02-a133-b4bd89f426b3")
-		(property "Reference" "R302"
+		(property "Reference" "R301"
 			(at 198.12 88.646 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2827,7 +2827,7 @@
 		(instances
 			(project "main_power_module"
 				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f"
-					(reference "R302")
+					(reference "R301")
 					(unit 1)
 				)
 			)
@@ -2845,7 +2845,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94dfac0e-dbcf-4bfe-8a70-39195172180c")
-		(property "Reference" "#PWR0302"
+		(property "Reference" "#PWR0305"
 			(at 228.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2905,7 +2905,7 @@
 		(instances
 			(project "main_power_module"
 				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f"
-					(reference "#PWR0302")
+					(reference "#PWR0305")
 					(unit 1)
 				)
 			)
@@ -3007,7 +3007,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "adccedbd-3f75-4012-939a-8fcbc886d406")
-		(property "Reference" "#PWR0305"
+		(property "Reference" "#PWR0303"
 			(at 203.2 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3067,7 +3067,7 @@
 		(instances
 			(project "main_power_module"
 				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f"
-					(reference "#PWR0305")
+					(reference "#PWR0303")
 					(unit 1)
 				)
 			)
@@ -3166,7 +3166,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d199f0fb-dccf-4633-a126-a3997f50b5b1")
-		(property "Reference" "#PWR0304"
+		(property "Reference" "#PWR0301"
 			(at 199.39 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3227,7 +3227,7 @@
 		(instances
 			(project "main_power_module"
 				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f"
-					(reference "#PWR0304")
+					(reference "#PWR0301")
 					(unit 1)
 				)
 			)
@@ -3245,7 +3245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d510b81f-2c61-4d70-b394-c6b2bbcb506b")
-		(property "Reference" "#PWR0301"
+		(property "Reference" "#PWR0302"
 			(at 203.2 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3305,7 +3305,7 @@
 		(instances
 			(project "main_power_module"
 				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f"
-					(reference "#PWR0301")
+					(reference "#PWR0302")
 					(unit 1)
 				)
 			)

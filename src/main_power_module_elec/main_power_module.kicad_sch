@@ -10570,6 +10570,16 @@
 		)
 		(uuid "97914e8c-c785-4ea8-b36b-3dfe51edaea3")
 	)
+	(label "CAN_RXD"
+		(at 92.71 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a153a509-41b7-4855-80f7-c00a87e46650")
+	)
 	(label "SWDIO"
 		(at 95.25 80.01 0)
 		(effects
@@ -10611,16 +10621,6 @@
 		)
 		(uuid "af503210-ad55-4501-8c28-796d716529f7")
 	)
-	(label "CAN_TXD"
-		(at 95.25 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b90b034d-4cc3-439e-8071-a661110bd52e")
-	)
 	(label "{RST SWCLK SWDIO SWO}"
 		(at 74.93 25.4 180)
 		(effects
@@ -10631,15 +10631,15 @@
 		)
 		(uuid "c1ceb1b0-acae-4dbe-a2fa-629edcff9fe2")
 	)
-	(label "CAN_RXD"
-		(at 95.25 130.81 0)
+	(label "CAN_TXD"
+		(at 92.71 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c408b2ad-6672-4e17-b57b-9d415dbd5c42")
+		(uuid "c3657151-288e-4826-8125-52511104ce99")
 	)
 	(label "E-Stop"
 		(at 166.37 123.19 0)
@@ -11055,7 +11055,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MF52A103F3950"
+		(property "Value" "NCP15XH103F03RC"
 			(at 49.784 105.5371 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11066,7 +11066,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 46.99 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -11136,7 +11136,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MF52A103F3950"
+		(property "Value" "NCP15XH103F03RC"
 			(at 25.654 105.5371 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11147,7 +11147,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 22.86 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -11537,7 +11537,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 254 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11851,7 +11851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 227.33 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12012,7 +12012,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 267.97 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12171,7 +12171,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 279.4 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12594,7 +12594,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 250.19 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12675,7 +12675,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 223.52 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -12913,7 +12913,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 87.63 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13071,7 +13071,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 17.78 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -13152,7 +13152,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 41.91 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -13233,7 +13233,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 171.45 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13526,7 +13526,7 @@
 		(dnp no)
 		(uuid "57e0bcd6-c805-47fa-8cbd-c8f238d26563")
 		(property "Reference" "Q101"
-			(at 190.754 155.3209 0)
+			(at 189.23 155.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13537,7 +13537,7 @@
 			)
 		)
 		(property "Value" "SSM3K333R"
-			(at 190.754 157.226 0)
+			(at 189.23 157.8611 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14112,7 +14112,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 275.59 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -14426,7 +14426,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 233.68 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -14585,7 +14585,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 237.49 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -14744,7 +14744,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 243.84 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -15320,7 +15320,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 243.84 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15962,7 +15962,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 171.45 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -16121,7 +16121,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 260.35 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -16202,7 +16202,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 171.45 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -16892,7 +16892,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 205.74 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -16974,7 +16974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 54.61 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -17289,7 +17289,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 213.36 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -17924,7 +17924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LQFP64-10x10mm"
+		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
 			(at 134.366 44.196 0)
 			(hide yes)
 			(show_name no)
@@ -18193,7 +18193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 209.55 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -18354,7 +18354,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 171.45 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -18755,7 +18755,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-523"
 			(at 166.37 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -18918,7 +18918,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LQFP64-10x10mm"
+		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
 			(at 239.776 30.226 0)
 			(hide yes)
 			(show_name no)
@@ -19757,7 +19757,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 87.63 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -19838,7 +19838,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 271.78 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19919,7 +19919,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 223.52 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20000,7 +20000,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 264.16 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20082,7 +20082,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LQFP64-10x10mm"
+		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
 			(at 274.066 87.376 0)
 			(hide yes)
 			(show_name no)
@@ -20351,7 +20351,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.17 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20547,7 +20547,7 @@
 	)
 	(sheet
 		(at 137.16 43.18)
-		(size 26.67 5.08)
+		(size 26.162 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)

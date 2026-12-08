@@ -3108,6 +3108,16 @@
 		)
 		(uuid "b58cef9f-51c5-4e0e-aa69-c75e53499c82")
 	)
+	(text "50V"
+		(exclude_from_sim no)
+		(at 51.816 53.594 90)
+		(effects
+			(font
+				(size 0.508 0.508)
+			)
+		)
+		(uuid "b7cc8841-f8d9-4dda-a895-86cb68b96ec4")
+	)
 	(text "@ 2A"
 		(exclude_from_sim no)
 		(at 226.568 31.75 0)
@@ -3229,7 +3239,7 @@
 		(uuid "76b90c43-d68a-4585-ada9-dd7457f1fe2f")
 	)
 	(junction
-		(at 265.43 48.26)
+		(at 254 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77649dff-04d2-4811-882f-5ac358744c2e")
@@ -3307,7 +3317,7 @@
 		(uuid "cbec059b-2c4f-42d8-821e-dd746a354f7a")
 	)
 	(junction
-		(at 257.81 48.26)
+		(at 246.38 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce15b58b-02f3-44b6-9e5d-b6d6dfa93e88")
@@ -3374,7 +3384,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 48.26) (xy 265.43 48.26)
+			(xy 252.73 48.26) (xy 254 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3394,7 +3404,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 48.26) (xy 259.08 48.26)
+			(xy 246.38 48.26) (xy 247.65 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3774,7 +3784,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 46.99) (xy 257.81 48.26)
+			(xy 246.38 46.99) (xy 246.38 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3814,7 +3824,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 48.26) (xy 265.43 48.26)
+			(xy 255.27 48.26) (xy 254 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3834,7 +3844,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 48.26) (xy 265.43 49.53)
+			(xy 254 48.26) (xy 254 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3864,7 +3874,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 48.26) (xy 257.81 49.53)
+			(xy 246.38 48.26) (xy 246.38 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4024,7 +4034,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 46.99) (xy 265.43 48.26)
+			(xy 254 46.99) (xy 254 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4396,7 +4406,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 205.74 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4477,7 +4487,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 195.58 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4527,7 +4537,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 257.81 54.61 0)
+		(at 246.38 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4538,7 +4548,7 @@
 		(fields_autoplaced yes)
 		(uuid "04f25ebf-cdf1-4236-a18e-92b123a9926a")
 		(property "Reference" "#PWR0211"
-			(at 257.81 60.96 0)
+			(at 246.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4549,7 +4559,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 257.81 59.69 0)
+			(at 246.38 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4559,7 +4569,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 54.61 0)
+			(at 246.38 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4570,7 +4580,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 54.61 0)
+			(at 246.38 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4581,7 +4591,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 257.81 54.61 0)
+			(at 246.38 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4636,7 +4646,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 102.87 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4715,7 +4725,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FNR5040S"
 			(at 91.44 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4796,7 +4806,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 104.14 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5002,7 +5012,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 257.81 46.99 0)
+		(at 246.38 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5013,7 +5023,7 @@
 		(fields_autoplaced yes)
 		(uuid "20b8e07f-40bb-43a2-82e2-397cabd6aee5")
 		(property "Reference" "#PWR0204"
-			(at 257.81 50.8 0)
+			(at 246.38 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5024,7 +5034,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 257.81 41.91 0)
+			(at 246.38 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5034,7 +5044,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 46.99 0)
+			(at 246.38 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5045,7 +5055,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 46.99 0)
+			(at 246.38 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5056,7 +5066,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 257.81 46.99 0)
+			(at 246.38 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5105,7 +5115,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.762 0.762)
 				)
 			)
 		)
@@ -5504,7 +5514,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 80.01 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5897,7 +5907,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 45.72 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6057,7 +6067,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 205.74 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6450,7 +6460,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-882"
 			(at 215.9 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6620,7 +6630,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FNR4020S"
 			(at 191.77 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6774,7 +6784,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.762 0.762)
 				)
 				(justify left)
 			)
@@ -6860,7 +6870,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
 			(at 109.22 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6941,7 +6951,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 210.82 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7100,7 +7110,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 210.82 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7252,7 +7262,7 @@
 		(fields_autoplaced yes)
 		(uuid "6bad7a08-e01b-4cdb-a33e-dd49591269d6")
 		(property "Reference" "D201"
-			(at 82.55 49.5299 90)
+			(at 82.55 50.1649 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7263,12 +7273,12 @@
 			)
 		)
 		(property "Value" "SMF30A"
-			(at 82.55 52.0699 90)
+			(at 82.55 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.762 0.762)
 				)
 				(justify left)
 			)
@@ -7559,7 +7569,7 @@
 	)
 	(symbol
 		(lib_id "power:VDDA")
-		(at 265.43 46.99 0)
+		(at 254 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7570,7 +7580,7 @@
 		(fields_autoplaced yes)
 		(uuid "7cff23f9-372e-42a1-8f94-efcdaed0abce")
 		(property "Reference" "#PWR0205"
-			(at 265.43 50.8 0)
+			(at 254 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7581,7 +7591,7 @@
 			)
 		)
 		(property "Value" "VDDA"
-			(at 265.43 41.91 0)
+			(at 254 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7591,7 +7601,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 46.99 0)
+			(at 254 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7602,7 +7612,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 46.99 0)
+			(at 254 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7613,7 +7623,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDDA\""
-			(at 265.43 46.99 0)
+			(at 254 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7747,7 +7757,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10"
 			(at 49.53 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7874,7 +7884,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 265.43 54.61 0)
+		(at 254 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7885,7 +7895,7 @@
 		(fields_autoplaced yes)
 		(uuid "8775c6cf-b456-4581-986e-a3c369e1dc53")
 		(property "Reference" "#PWR0212"
-			(at 265.43 60.96 0)
+			(at 254 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7896,7 +7906,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 265.43 59.69 0)
+			(at 254 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7906,7 +7916,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 54.61 0)
+			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7917,7 +7927,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 54.61 0)
+			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7928,7 +7938,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 265.43 54.61 0)
+			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7983,7 +7993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 187.96 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8468,7 +8478,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 182.88 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8675,7 +8685,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 261.62 48.26 90)
+		(at 250.19 48.26 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8685,7 +8695,7 @@
 		(dnp no)
 		(uuid "c4cc0695-732d-4b4e-9617-79fe72c22403")
 		(property "Reference" "FB201"
-			(at 261.62 44.45 90)
+			(at 250.19 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8695,7 +8705,7 @@
 			)
 		)
 		(property "Value" "600R"
-			(at 261.62 45.72 90)
+			(at 250.19 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8705,7 +8715,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 261.62 50.038 90)
+			(at 250.19 50.038 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8716,7 +8726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 48.26 0)
+			(at 250.19 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8727,7 +8737,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 261.62 48.26 0)
+			(at 250.19 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9021,7 +9031,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -9102,7 +9112,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
 			(at 50.8 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -9152,7 +9162,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 265.43 52.07 0)
+		(at 254 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9162,7 +9172,7 @@
 		(dnp no)
 		(uuid "d5205163-9c8e-4e00-bc81-4514c1ad3cac")
 		(property "Reference" "C206"
-			(at 266.446 51.308 90)
+			(at 255.016 51.308 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9173,7 +9183,7 @@
 			)
 		)
 		(property "Value" "220n"
-			(at 264.414 51.308 90)
+			(at 252.984 51.308 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9183,8 +9193,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 265.43 52.07 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 254 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9195,7 +9205,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 52.07 0)
+			(at 254 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9206,7 +9216,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 265.43 52.07 0)
+			(at 254 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9233,7 +9243,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 257.81 52.07 0)
+		(at 246.38 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9243,7 +9253,7 @@
 		(dnp no)
 		(uuid "d6708661-bb62-4067-bc31-78be5c15b234")
 		(property "Reference" "C205"
-			(at 258.826 51.308 90)
+			(at 247.396 51.308 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9254,7 +9264,7 @@
 			)
 		)
 		(property "Value" "220n"
-			(at 256.794 51.308 90)
+			(at 245.364 51.308 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9264,8 +9274,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 257.81 52.07 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 246.38 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9276,7 +9286,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 52.07 0)
+			(at 246.38 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9287,7 +9297,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 257.81 52.07 0)
+			(at 246.38 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9345,7 +9355,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 156.21 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9706,7 +9716,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 266.7 48.26 270)
+		(at 255.27 48.26 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9717,7 +9727,7 @@
 		(fields_autoplaced yes)
 		(uuid "f396676b-f790-453a-af4b-b55141d0b721")
 		(property "Reference" "#FLG0203"
-			(at 268.605 48.26 0)
+			(at 257.175 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9728,7 +9738,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 270.51 48.2599 90)
+			(at 259.08 48.2599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9739,7 +9749,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 266.7 48.26 0)
+			(at 255.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9750,7 +9760,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 48.26 0)
+			(at 255.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9761,7 +9771,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 266.7 48.26 0)
+			(at 255.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

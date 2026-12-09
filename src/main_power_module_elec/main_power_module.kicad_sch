@@ -12417,7 +12417,7 @@
 		(dnp no)
 		(uuid "333a4741-dfbd-49ea-a834-38e8780cf83c")
 		(property "Reference" "Y101"
-			(at 91.44 55.88 90)
+			(at 90.424 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

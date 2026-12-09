@@ -5257,7 +5257,7 @@
 		(dnp no)
 		(uuid "25f00e60-1154-4355-8450-1f3a10f3c7bb")
 		(property "Reference" "J201"
-			(at 64.262 45.466 0)
+			(at 62.992 45.466 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6520,7 +6520,7 @@
 		(dnp no)
 		(uuid "4dcea782-743c-48ac-aff5-d739badf3930")
 		(property "Reference" "U202"
-			(at 194.056 104.14 0)
+			(at 195.326 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7170,7 +7170,7 @@
 		(dnp no)
 		(uuid "6539dfb0-3676-4eea-8124-7e280c17ca1f")
 		(property "Reference" "U203"
-			(at 60.706 113.03 0)
+			(at 61.976 113.284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8209,7 +8209,7 @@
 		(dnp no)
 		(uuid "a18356af-5eb5-4c1d-8da0-e2e49a33f4ea")
 		(property "Reference" "U201"
-			(at 163.576 44.45 0)
+			(at 164.846 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

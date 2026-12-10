@@ -12272,7 +12272,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BSMD1206C-1100T"
+		(property "Value" "BSMD1206C-0250T"
 			(at 11.684 82.804 90)
 			(show_name no)
 			(do_not_autoplace no)

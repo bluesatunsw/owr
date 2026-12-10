@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "5V Regulator 650kHz")
-		(date "2026-11-27")
-		(rev "2.0")
+		(date "2026-12-10")
+		(rev "3.0")
 		(company "BlueSat")
 	)
 	(lib_symbols

@@ -7150,9 +7150,9 @@
 		)
 		(uuid "d494873a-001a-4abc-aa1b-4ebfd116dfaa")
 	)
-	(text "E-Stop pullup and debouncing"
+	(text "E-Stop pullup and debouncing (22ms)"
 		(exclude_from_sim no)
-		(at 226.314 150.114 90)
+		(at 226.314 149.86 90)
 		(effects
 			(font
 				(size 0.508 0.508)
@@ -12772,7 +12772,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220n"
+		(property "Value" "22u"
 			(at 222.504 152.908 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12783,7 +12783,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 223.52 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -13021,7 +13021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Bluesat:PQFN_5x6mm_E_DGS"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 199.39 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -15899,7 +15899,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SM03B-PASS"
+		(property "Value" "BM03B-PASS"
 			(at 65.278 121.666 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16614,7 +16614,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SM04B-PASS"
+		(property "Value" "BM04B-PASS"
 			(at 207.01 159.512 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16624,7 +16624,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Bluesat:SM04B-PASS"
+		(property "Footprint" "Bluesat:BM04B-PASS"
 			(at 210.82 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -18267,7 +18267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+		(property "Footprint" "Bluesat:LQFP-64-0.5"
 			(at 134.366 44.196 0)
 			(hide yes)
 			(show_name no)
@@ -19171,7 +19171,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SM02B-PASS"
+		(property "Value" "BM02B-PASS"
 			(at 19.558 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19261,7 +19261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+		(property "Footprint" "Bluesat:LQFP-64-0.5"
 			(at 239.776 30.226 0)
 			(hide yes)
 			(show_name no)
@@ -20505,7 +20505,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+		(property "Footprint" "Bluesat:LQFP-64-0.5"
 			(at 274.066 87.376 0)
 			(hide yes)
 			(show_name no)

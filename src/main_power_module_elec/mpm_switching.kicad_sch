@@ -2864,7 +2864,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Bluesat:PQFN_5x6mm_E_DGS"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 205.74 95.25 0)
 			(hide yes)
 			(show_name no)

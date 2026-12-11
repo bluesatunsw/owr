@@ -1733,7 +1733,7 @@
 	)
 	(text "Discharging a channel"
 		(exclude_from_sim no)
-		(at 113.284 87.884 90)
+		(at 108.966 87.884 90)
 		(effects
 			(font
 				(size 0.508 0.508)
@@ -1777,7 +1777,7 @@
 		(uuid "86d9bb8a-725f-44c4-b681-a3da017d8e93")
 	)
 	(junction
-		(at 114.3 100.33)
+		(at 113.03 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "92cc2eaf-6515-4cfa-8635-4928d7def8c3")
@@ -1838,7 +1838,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 100.33) (xy 114.3 101.6)
+			(xy 113.03 100.33) (xy 113.03 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1878,7 +1878,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 100.33) (xy 114.3 100.33)
+			(xy 111.76 100.33) (xy 113.03 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1905,6 +1905,16 @@
 			(type default)
 		)
 		(uuid "5f32a10b-e460-4d42-852b-b570081ad305")
+	)
+	(wire
+		(pts
+			(xy 119.38 100.33) (xy 120.65 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "658d160e-29b1-4095-847b-d718edeb32a7")
 	)
 	(wire
 		(pts
@@ -1998,7 +2008,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 100.33) (xy 115.57 100.33)
+			(xy 113.03 100.33) (xy 114.3 100.33)
 		)
 		(stroke
 			(width 0)
@@ -2076,6 +2086,26 @@
 		)
 		(uuid "f3410905-9065-4f83-b26e-a5d8ca30ecdf")
 	)
+	(wire
+		(pts
+			(xy 85.09 100.33) (xy 86.36 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f56f580d-ad1c-45b5-84b4-629ff2ed62a9")
+	)
+	(label "E-StopGate"
+		(at 86.36 100.33 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "227486b3-4c93-4ce7-9652-21818e1522aa")
+	)
 	(label "ChannelLoad_Neg"
 		(at 154.94 120.65 90)
 		(effects
@@ -2116,6 +2146,26 @@
 		)
 		(uuid "81f3b909-888a-4375-a996-451fd07313fd")
 	)
+	(label "ChannelDischarge"
+		(at 111.76 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b96bd7c8-2d46-42d9-91b4-a904edf121f9")
+	)
+	(label "~{EN}Gate"
+		(at 120.65 100.33 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "de6f5e79-f673-4d91-8f7b-2c8099e4b66e")
+	)
 	(hierarchical_label "CurrentSense"
 		(shape input)
 		(at 147.32 113.03 180)
@@ -2129,7 +2179,7 @@
 	)
 	(hierarchical_label "~{EN}"
 		(shape input)
-		(at 113.03 100.33 180)
+		(at 111.76 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2140,7 +2190,7 @@
 	)
 	(hierarchical_label "E-Stop"
 		(shape input)
-		(at 86.36 100.33 180)
+		(at 80.01 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2511,7 +2561,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 114.3 104.14 0)
+		(at 113.03 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2521,7 +2571,7 @@
 		(dnp no)
 		(uuid "3e4d7885-c292-4c9f-8f4c-2a72a61869a7")
 		(property "Reference" "R405"
-			(at 112.776 104.14 90)
+			(at 111.506 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2531,7 +2581,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 114.3 104.14 90)
+			(at 113.03 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2541,7 +2591,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 114.3 104.14 0)
+			(at 113.03 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2552,7 +2602,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 104.14 0)
+			(at 113.03 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,7 +2613,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 114.3 104.14 0)
+			(at 113.03 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2707,7 +2757,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 118.11 100.33 270)
+		(at 116.84 100.33 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2717,7 +2767,7 @@
 		(dnp no)
 		(uuid "5962ddfd-6bfd-4bda-9d34-e4d5f69d4c45")
 		(property "Reference" "R404"
-			(at 118.11 98.806 90)
+			(at 116.84 98.806 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2727,7 +2777,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 118.11 100.33 90)
+			(at 116.84 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2737,7 +2787,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 118.11 100.33 0)
+			(at 116.84 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2748,7 +2798,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 100.33 0)
+			(at 116.84 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2759,7 +2809,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 118.11 100.33 0)
+			(at 116.84 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2818,7 +2868,7 @@
 			)
 		)
 		(property "Value" "SBR0240LP-7"
-			(at 140.208 89.916 0)
+			(at 140.97 89.916 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2827,7 +2877,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-882"
 			(at 146.05 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2889,7 +2939,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 114.3 106.68 0)
+		(at 113.03 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2899,7 +2949,7 @@
 		(dnp no)
 		(uuid "62e1df58-297b-4665-96de-af14d1d42813")
 		(property "Reference" "#PWR0405"
-			(at 114.3 113.03 0)
+			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2910,7 +2960,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 110.49 0)
+			(at 113.03 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2920,7 +2970,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 106.68 0)
+			(at 113.03 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2931,7 +2981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 106.68 0)
+			(at 113.03 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2942,7 +2992,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 106.68 0)
+			(at 113.03 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3630,6 +3680,97 @@
 				)
 				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f/dea6eaca-a7d8-4187-9f88-9a9d12f760b6"
 					(reference "R701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 82.55 100.33 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa15248e-e43c-495c-84b0-d458958336ef")
+		(property "Reference" "R409"
+			(at 82.55 98.806 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 82.55 100.33 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 82.55 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 82.55 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8ee73a00-acf5-4420-9f4e-6294e95a2650")
+		)
+		(pin "1"
+			(uuid "d29425cf-6597-43d4-a199-de3e59d8caba")
+		)
+		(instances
+			(project "main_power_module"
+				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f/042a0877-55bd-4156-b326-5ea473aa1693"
+					(reference "R609")
+					(unit 1)
+				)
+				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f/5aa6b1c6-2848-484e-ab9d-37f0ee86cc48"
+					(reference "R409")
+					(unit 1)
+				)
+				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f/8baff86d-753a-4eb4-8aa6-e707d524aefc"
+					(reference "R509")
+					(unit 1)
+				)
+				(path "/05dbdbd2-5946-4a3a-8ea0-ef9e5f404c7e/6c7820fa-f0f8-44e1-8aab-53073cff2c7f/dea6eaca-a7d8-4187-9f88-9a9d12f760b6"
+					(reference "R709")
 					(unit 1)
 				)
 			)

@@ -6973,7 +6973,7 @@
 		)
 		(uuid "46546eb7-2498-4d1e-810b-dba6d1f4b9a9")
 	)
-	(text "Channel 1"
+	(text "Channel 2"
 		(exclude_from_sim no)
 		(at 79.756 186.436 0)
 		(effects
@@ -7020,7 +7020,7 @@
 		)
 		(uuid "5a024e71-067d-4941-bdba-6a2624864c7f")
 	)
-	(text "Channel 2"
+	(text "Channel 1"
 		(exclude_from_sim no)
 		(at 64.516 186.436 0)
 		(effects

@@ -481,9 +481,9 @@
 				(alternate "USART2_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 19.05 30.48 180)
+				(at -16.51 6.35 0)
 				(length 2.54)
-				(name "PA4_DRV_CAL"
+				(name "PA4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1443,9 +1443,9 @@
 				(alternate "USART2_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -16.51 6.35 0)
+				(at 19.05 30.48 180)
 				(length 2.54)
-				(name "PB4"
+				(name "PB4_DRV_CAL"
 					(effects
 						(font
 							(size 1.27 1.27)

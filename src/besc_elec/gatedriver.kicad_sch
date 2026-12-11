@@ -1650,13 +1650,23 @@
 	)
 	(text "@50V"
 		(exclude_from_sim no)
-		(at 108.204 76.454 0)
+		(at 108.458 82.296 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "63703f0e-2fce-4a8c-b620-58e13820aa62")
+	)
+	(text "@50V"
+		(exclude_from_sim no)
+		(at 112.776 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "819baa53-c995-4073-806d-ed713cfec99d")
 	)
 	(text "CSA gain 20 V/V (GAIN pin Hi-Z)\nRange: +/-1.4 V around 1.65 V / (20 x 1 mOhm)\nADC max 2.9 V -> usable -70 A to +62 A (peak 42 A)\nPeak current: 30 A RMS x sqrt(2) = 42 A\n40 V/V would clip at +/-35 A\nResolution: 2.9 V / 4096 / (20 x 1 mOhm) = 35 mA/count"
 		(exclude_from_sim no)
@@ -1699,6 +1709,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "10aff64d-d5c8-464a-b400-c0833681d1f4")
+	)
+	(junction
+		(at 109.22 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2cd99ef0-b901-4c6a-a7b6-decee157de2c")
 	)
 	(junction
 		(at 187.96 93.98)
@@ -2112,6 +2128,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 78.74) (xy 113.03 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7e6e364-01ae-4ff2-99f5-0834e249b442")
+	)
+	(wire
+		(pts
 			(xy 179.07 99.06) (xy 177.8 99.06)
 		)
 		(stroke
@@ -2119,6 +2145,16 @@
 			(type default)
 		)
 		(uuid "d7f39a61-e22e-4181-b6e4-8a6d5e5d8ef9")
+	)
+	(wire
+		(pts
+			(xy 109.22 73.66) (xy 113.03 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d82a461c-4772-4fb8-8c05-d5383dc31152")
 	)
 	(wire
 		(pts
@@ -2508,7 +2544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "161dd4c0-2ddf-4781-949e-35305f10eaab")
-		(property "Reference" "C203"
+		(property "Reference" "C204"
 			(at 118.364 68.326 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -2530,7 +2566,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 118.11 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -2570,9 +2606,9 @@
 			(uuid "f035ac08-7313-46fa-84b7-5fa87436fd81")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "C203")
+					(reference "C204")
 					(unit 1)
 				)
 			)
@@ -2590,7 +2626,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16edf867-db80-4a90-b3b9-7b554b7afda6")
-		(property "Reference" "C201"
+		(property "Reference" "C202"
 			(at 113.919 76.962 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -2601,7 +2637,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "4u7"
 			(at 112.141 76.962 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -2652,9 +2688,9 @@
 			(uuid "a7c0aad1-cc55-46f1-b3da-9577c9b75ade")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "C201")
+					(reference "C202")
 					(unit 1)
 				)
 			)
@@ -2671,7 +2707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b175532-a1a1-48f1-ab5b-7e9ca8c07659")
-		(property "Reference" "C204"
+		(property "Reference" "C205"
 			(at 122.174 68.326 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -2733,9 +2769,9 @@
 			(uuid "683f3c3f-6bd2-4d6c-af59-8c39cc50bab7")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "C204")
+					(reference "C205")
 					(unit 1)
 				)
 			)
@@ -2752,7 +2788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39553569-c0d9-42cc-9472-1c108ae75391")
-		(property "Reference" "#PWR0214"
+		(property "Reference" "#PWR0212"
 			(at 191.77 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2810,9 +2846,9 @@
 			(uuid "67499292-95ae-44f2-a170-dd2a18e57d39")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0214")
+					(reference "#PWR0212")
 					(unit 1)
 				)
 			)
@@ -2891,7 +2927,7 @@
 			(uuid "203da581-f160-41db-b397-1c4d3b74c51f")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
 					(reference "R201")
 					(unit 1)
@@ -2910,7 +2946,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b94e85f-6154-493c-a379-2ec9725db931")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR0208"
 			(at 166.37 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2968,9 +3004,9 @@
 			(uuid "32004c49-6e96-4a4b-8e8f-d28912a03e46")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0210")
+					(reference "#PWR0208")
 					(unit 1)
 				)
 			)
@@ -3049,7 +3085,7 @@
 			(uuid "4a79fdcd-0163-4c51-a1cc-f0c48954f6df")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
 					(reference "R203")
 					(unit 1)
@@ -3068,7 +3104,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6017a967-22cc-42ee-9c10-7953828e3025")
-		(property "Reference" "#PWR0208"
+		(property "Reference" "#PWR0206"
 			(at 166.37 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3126,9 +3162,9 @@
 			(uuid "64595ef3-d799-48a7-93b2-8f98c84e6f76")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0208")
+					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -3145,7 +3181,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69541d4e-8651-4986-9112-f16b23f85aa4")
-		(property "Reference" "#PWR0212"
+		(property "Reference" "#PWR0210"
 			(at 184.15 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3203,9 +3239,91 @@
 			(uuid "5b5ac508-60b1-4624-9c15-7d4b9fc9c4c2")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0212")
+					(reference "#PWR0210")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Bluesat:C_CompactV")
+		(at 109.22 76.2 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76744920-61fe-4762-aed6-ef4bf976ab82")
+		(property "Reference" "C201"
+			(at 110.109 76.962 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4u7"
+			(at 108.331 76.962 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 109.22 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, compact symbol"
+			(at 109.22 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8a4263ba-adf1-483c-acb2-3aaa72d4a54d")
+		)
+		(pin "1"
+			(uuid "be08aec1-1d76-485c-af68-4559a7bf087c")
+		)
+		(instances
+			(project "besc"
+				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
+					(reference "C201")
 					(unit 1)
 				)
 			)
@@ -3284,7 +3402,7 @@
 			(uuid "0bb7fbd5-017b-4156-9394-5d6761befe13")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
 					(reference "R202")
 					(unit 1)
@@ -3303,7 +3421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78c4a8d5-58d5-44a9-a2ee-8708c20f48b8")
-		(property "Reference" "#PWR0207"
+		(property "Reference" "#PWR0205"
 			(at 165.1 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3361,9 +3479,9 @@
 			(uuid "f16f7633-1a67-45fd-a367-d397c78eb7b2")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0207")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -3380,7 +3498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e2f96d9-7aac-4249-8293-332f27e11b37")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR0204"
 			(at 161.29 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3438,9 +3556,9 @@
 			(uuid "fde27781-0638-4327-afc0-2d880a91c025")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0206")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -3519,7 +3637,7 @@
 			(uuid "747332f7-1be8-4225-944d-32c9dfb5583d")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
 					(reference "R205")
 					(unit 1)
@@ -3538,7 +3656,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ad212c0-ba95-4453-87ca-9686f0c6a765")
-		(property "Reference" "C206"
+		(property "Reference" "C207"
 			(at 167.386 113.792 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3600,9 +3718,9 @@
 			(uuid "e1b24715-f509-4e91-8526-a9171c6d8548")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "C206")
+					(reference "C207")
 					(unit 1)
 				)
 			)
@@ -3619,7 +3737,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "951216d2-4434-4c8f-b1e6-9256d8a2e26c")
-		(property "Reference" "#PWR0211"
+		(property "Reference" "#PWR0209"
 			(at 175.26 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3677,9 +3795,9 @@
 			(uuid "88ed1c84-9268-4e97-a2b1-fe6b38f572e7")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0211")
+					(reference "#PWR0209")
 					(unit 1)
 				)
 			)
@@ -3696,7 +3814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96b7ec13-a02c-45ff-847f-d1a8cf0ba532")
-		(property "Reference" "#PWR0209"
+		(property "Reference" "#PWR0207"
 			(at 166.37 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3754,9 +3872,9 @@
 			(uuid "b77a66ed-1d45-4b1a-9598-85d2cecdc5ad")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0209")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 			)
@@ -3984,7 +4102,7 @@
 			(uuid "9bcf406b-f8d2-4b4e-a70d-61058d9d15fa")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
 					(reference "U201")
 					(unit 1)
@@ -4004,7 +4122,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4134c19-44be-4045-b587-6b7a090c93ca")
-		(property "Reference" "C207"
+		(property "Reference" "C208"
 			(at 172.212 85.471 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4066,9 +4184,9 @@
 			(uuid "b2efef6c-3188-4536-ac1a-164aee91e3fb")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "C207")
+					(reference "C208")
 					(unit 1)
 				)
 			)
@@ -4085,7 +4203,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5b7e12a-3350-48c4-a85d-44cc04c88966")
-		(property "Reference" "#PWR0213"
+		(property "Reference" "#PWR0211"
 			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4143,9 +4261,9 @@
 			(uuid "00c07c82-9bfa-4c6a-b478-3a994f91376f")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0213")
+					(reference "#PWR0211")
 					(unit 1)
 				)
 			)
@@ -4153,7 +4271,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 113.03 73.66 0)
+		(at 109.22 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4163,7 +4281,7 @@
 		(dnp no)
 		(uuid "b7336c53-bf32-41b9-9faf-33b6039f1b4f")
 		(property "Reference" "#PWR0201"
-			(at 113.03 77.47 0)
+			(at 109.22 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4174,7 +4292,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 108.966 72.136 0)
+			(at 105.156 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4184,7 +4302,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 73.66 0)
+			(at 109.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4195,7 +4313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 73.66 0)
+			(at 109.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4206,7 +4324,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 113.03 73.66 0)
+			(at 109.22 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4220,7 +4338,7 @@
 			(uuid "ab0a398c-09f7-43b9-b98b-511766b2573e")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
 					(reference "#PWR0201")
 					(unit 1)
@@ -4239,7 +4357,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc68e2af-808b-4cd2-b920-d15db3d602ee")
-		(property "Reference" "C205"
+		(property "Reference" "C206"
 			(at 126.492 71.882 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4301,9 +4419,9 @@
 			(uuid "daca4699-4f82-467c-8959-b650638433ed")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "C205")
+					(reference "C206")
 					(unit 1)
 				)
 			)
@@ -4378,7 +4496,7 @@
 			(uuid "5de87dcd-1368-45b8-b812-bb0482518dbe")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
 					(reference "#PWR0202")
 					(unit 1)
@@ -4397,7 +4515,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e51e5fff-e60a-4cec-9c6d-f642c722f448")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0203"
 			(at 120.65 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4455,9 +4573,9 @@
 			(uuid "d9d77187-cad6-4c17-afe5-148447a837ca")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "#PWR0204")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -4475,7 +4593,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eed691d0-09eb-43aa-9841-820b7ad93c95")
-		(property "Reference" "C202"
+		(property "Reference" "C203"
 			(at 117.729 76.962 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4537,9 +4655,9 @@
 			(uuid "defaaa25-26c5-4d5a-a9e5-dba0b26cab69")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
-					(reference "C202")
+					(reference "C203")
 					(unit 1)
 				)
 			)
@@ -4618,7 +4736,7 @@
 			(uuid "f2a6b590-adcb-4038-b01a-0751bf8f6b14")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/338ab53d-4fa6-4b23-a24e-1380829c260b"
 					(reference "R204")
 					(unit 1)

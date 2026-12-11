@@ -1456,7 +1456,7 @@
 			(uuid "f3d7e24a-e837-4237-b890-5cb698694ca4")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "#PWR0302")
 					(unit 1)
@@ -1546,7 +1546,7 @@
 			(uuid "55606699-3e8f-4aa0-9707-e78f97182711")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "C301")
 					(unit 1)
@@ -1631,7 +1631,7 @@
 			(uuid "b00d3e1c-b0da-4fa4-8fbb-00b32cb6fdbe")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "#PWR0305")
 					(unit 1)
@@ -1723,7 +1723,7 @@
 			(uuid "6e7cc15b-1cf8-4c6b-ac12-5f0b3520a4d5")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "Q301")
 					(unit 1)
@@ -1812,7 +1812,7 @@
 			(uuid "e5cdde81-5d7a-40d9-9190-f1cdb3bbb29b")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "R302")
 					(unit 1)
@@ -1904,7 +1904,7 @@
 			(uuid "099c84d8-b3b0-4db6-8909-cd0479847f35")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "Q302")
 					(unit 1)
@@ -1993,7 +1993,7 @@
 			(uuid "8530e556-bed8-4225-9f77-8c724638e274")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "R303")
 					(unit 1)
@@ -2078,7 +2078,7 @@
 			(uuid "a6939b1f-6a09-4730-aaf1-533392ebaf90")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "#PWR0304")
 					(unit 1)
@@ -2163,7 +2163,7 @@
 			(uuid "e7523d1e-e8ed-4d6a-ba36-ade0f85fdae0")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "#PWR0303")
 					(unit 1)
@@ -2253,7 +2253,7 @@
 			(uuid "99e838f8-6fb3-4f86-964a-b5a39ddbed9f")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "C302")
 					(unit 1)
@@ -2338,7 +2338,7 @@
 			(uuid "62915b32-eb3d-4016-862a-17fff3c28845")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "#PWR0301")
 					(unit 1)
@@ -2427,7 +2427,7 @@
 			(uuid "655bfb34-8a02-4e11-b5cd-fc37c3aa3b7e")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "R301")
 					(unit 1)
@@ -2515,7 +2515,7 @@
 			(uuid "d3ede326-38cf-459f-adcf-d17e3a84dae2")
 		)
 		(instances
-			(project "vesc2"
+			(project "besc"
 				(path "/2059a583-03d9-42e7-b042-844898d8f177/1b823304-293f-4595-a426-e06902eaf0d9"
 					(reference "NT301")
 					(unit 1)

@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.9,
-          "height": 3.5,
-          "width": 3.5
+          "drill": 0.0,
+          "height": 3.6,
+          "width": 1.8
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -86,11 +86,47 @@
           ""
         ],
         [
-          "copper_edge_clearance|65700000|111750000|803ec0df-c05d-4a87-be5a-a0e78d04dc4e|2c4d1cb2-38ed-462d-a0bb-2f85b88ed76c",
+          "copper_edge_clearance|55550000|93450000|f394de68-1254-4298-9c74-8d194d6bc22f|2856d53d-9b2c-4dbb-8244-a0d4f2a712b7",
           ""
         ],
         [
-          "copper_edge_clearance|84100000|111750000|803ec0df-c05d-4a87-be5a-a0e78d04dc4e|c9bd89b4-3155-4c9b-b3bd-70284fe6e112",
+          "copper_edge_clearance|55550000|99850000|f394de68-1254-4298-9c74-8d194d6bc22f|0e204e22-218e-47f1-acad-193559b5a134",
+          ""
+        ],
+        [
+          "copper_edge_clearance|90740000|75615000|b8c9903c-0b7e-40ce-87b0-09f901a5af6c|58adfd7e-8c20-476e-ad58-8c2ff7565c06",
+          ""
+        ],
+        [
+          "copper_edge_clearance|90740000|76885000|b8c9903c-0b7e-40ce-87b0-09f901a5af6c|34bc5cbe-747f-420e-be96-dea505fc994b",
+          ""
+        ],
+        [
+          "copper_edge_clearance|90740000|78155000|b8c9903c-0b7e-40ce-87b0-09f901a5af6c|dcb450fd-5fba-46c4-98c7-773b2c1d3ceb",
+          ""
+        ],
+        [
+          "starved_thermal|60925000|78575000|f8f37209-2462-43ac-946c-d3cc1ab87a07|4f10b4dc-be8f-4271-b9c1-b7385386c1c7|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|72075000|89600000|f8f37209-2462-43ac-946c-d3cc1ab87a07|147da8ae-786d-4409-9e10-60bc4f796000|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|76350000|77400000|f8f37209-2462-43ac-946c-d3cc1ab87a07|de91480d-5da3-4d97-8b20-745d109b7a01|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|80350000|77400000|f8f37209-2462-43ac-946c-d3cc1ab87a07|ee60c133-c903-4d78-9c26-4da3b856342d|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|81550000|74700000|f8f37209-2462-43ac-946c-d3cc1ab87a07|814d94eb-21aa-43e7-8937-859da133d11d|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|85775000|91800000|f8f37209-2462-43ac-946c-d3cc1ab87a07|579658f4-702a-4303-9dfc-0a09671a9f84|B.Cu",
           ""
         ]
       ],
@@ -539,7 +575,7 @@
     ]
   },
   "meta": {
-    "filename": "vesc2.kicad_pro",
+    "filename": "besc.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -761,18 +797,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "vesc2.kicad_sch",
-        "name": "vesc2",
+        "filename": "besc.kicad_sch",
+        "name": "besc",
         "uuid": "2059a583-03d9-42e7-b042-844898d8f177"
       }
     ],
-    "used_designators": "#FLG101-105,#FLG202,#FLG204-205,#FLG601-604,#PWR1-23,#PWR101-173,#PWR201-219,#PWR223,#PWR225-238,#PWR301-306,#PWR401-405,#PWR501-505,#PWR601-619,C1-11,C101-139,C201-207,C210,C214-217,C219-220,C222,C224-225,C227,C230-233,C250,C301-302,C401-402,C501-502,C601-611,D1-2,D101-108,D202,D220-221,D230,D601-603,F1,F101,H5,H101-104,IC1,J1,J101-105,J601,L1,L101-102,L202,L221,L230,L250,L601-602,NT301,NT401,NT501,Q301-302,Q401-402,Q501-502,R1-8,R101-120,R122,R201-206,R208-213,R220-222,R230-232,R301-304,R308-310,R401-404,R501-504,R510-512,R601-603,TH101-103,U1-3,U101-105,U201,U220,U230,U601-602,Y1,Y101",
+    "used_designators": "#FLG101-105,#FLG202,#FLG204-205,#FLG601-604,#PWR1-23,#PWR101-173,#PWR201-219,#PWR223,#PWR225-238,#PWR301-306,#PWR401-405,#PWR501-505,#PWR601-619,C1-11,C101-139,C201-208,C210,C214-217,C219-220,C222,C224-225,C227,C230-233,C250,C301-302,C401-402,C501-502,C601-611,D1-2,D101-108,D202,D220-221,D230,D601-603,F1,F101,H5,H101-104,IC1,J1,J101-105,J601,L1,L101-102,L202,L221,L230,L250,L601-602,NT301,NT401,NT501,Q301-302,Q401-402,Q501-502,R1-8,R101-120,R122,R201-206,R208-213,R220-222,R230-232,R301-304,R308-310,R401-404,R501-504,R510-512,R601-603,TH101-103,U1-3,U101-105,U201,U220,U230,U601-602,Y1,Y101",
     "variants": []
   },
   "sheets": [
     [
       "2059a583-03d9-42e7-b042-844898d8f177",
-      "vesc2"
+      "besc"
     ],
     [
       "338ab53d-4fa6-4b23-a24e-1380829c260b",

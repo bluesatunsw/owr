@@ -102,9 +102,9 @@
     <joint name="claw_link_1" type="prismatic">
         <parent link="end_effector"/>
         <child link="claw_1"/>
-        <origin xyz="0 0.035 0.1071"/>
+        <origin xyz="0 0.035 ${0.1071+0.04}"/>
         <axis xyz="0 1 0"/>
-        <limit lower="-0.035" upper="0" velocity="0" effort="0"/>
+        <limit lower="${-0.035/2}" upper="0" velocity="0" effort="0"/>
     </joint>
 
     <link name="claw_1">
@@ -126,9 +126,10 @@
     <joint name="claw_link_2" type="prismatic">
         <parent link="end_effector"/>
         <child link="claw_2"/>
-        <origin xyz="0 -0.035 0.1071"/>
+        <origin xyz="0 -0.035 ${0.1071+0.04}"/>
         <axis xyz="0 1 0"/>
-        <limit lower="0" upper="0.035" velocity="0" effort="0"/>
+        <limit lower="0" upper="${0.035/2}" velocity="0" effort="0"/>
+        <mimic joint="claw_link_1" multiplier="-1.0" offset="0.0"/> 
     </joint>
 
     <link name="claw_2">
@@ -143,6 +144,28 @@
 
     <gazebo reference="claw_2">
         <material>Gazebo/Blue</material>
+    </gazebo>
+    
+    <!-- KEYBOARD CLICKER -->
+
+    <joint type="fixed">
+        <parent link="claw_2"/>
+        <child link="keyboard_clicker"/>
+        <origin xyz="0 0 ${0.04 + 0.0035/2}"/>
+    </joint>
+
+    <link name="keyboard_clicker">
+        <visual>
+        <origin xyz="0 0 0"/>
+        <geometry>
+            <box size="0.012 0.012 0.0035"/>
+        </geometry>
+        <material name="orange"/>
+        </visual>
+    </link>
+
+    <gazebo reference="keyboard_clicker">
+    <material>Gazebo/Blue</material>
     </gazebo>
 
 </robot>

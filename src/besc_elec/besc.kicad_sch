@@ -17242,7 +17242,7 @@
 				)
 			)
 		)
-		(property "Value" "SBR0560S1-7"
+		(property "Value" "SBR0240LP-7"
 			(at 36.576 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17252,7 +17252,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-882"
 			(at 36.83 73.66 90)
 			(hide yes)
 			(show_name no)

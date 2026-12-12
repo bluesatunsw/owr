@@ -6986,6 +6986,16 @@
 		)
 		(uuid "47e42b1d-43e3-4cc0-961e-0c2ec2d2736b")
 	)
+	(text "Note: Arbitary value,\nsubject to change"
+		(exclude_from_sim no)
+		(at 198.882 141.986 90)
+		(effects
+			(font
+				(size 0.508 0.508)
+			)
+		)
+		(uuid "4e1a5a0c-9802-4e3f-a889-c62e5885e54c")
+	)
 	(text "EEPROM Storage"
 		(exclude_from_sim no)
 		(at 62.992 92.71 0)

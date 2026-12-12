@@ -1,5 +1,4 @@
 #![allow(internal_features)]
-#![feature(never_type)]
 #![feature(core_intrinsics)]
 #![no_std]
 #![no_main]
@@ -44,6 +43,8 @@ use stm32g4xx_hal::{
     stm32g4,
     time::{ExtU32, RateExtU32},
 };
+
+use crate::stm32g4::stm32g474::SYST;
 
 use canadensis_data_types::uavcan::node::execute_command_1_3::SERVICE as EXECUTE_COMMAND_SERVICE;
 use canadensis_data_types::uavcan::node::execute_command_1_3::{
@@ -325,10 +326,10 @@ fn main() -> ! {
 
         node.receive(&mut comms_handler).unwrap();
 
-        let cyhal_recv_time = syst.get_current();
-        syst.disable_counter();
+        let cyphal_recv_time = SYST::get_current();
 
-        defmt::debug!("{},{},", loop_iterations++, cyphal_recv_time);
+        defmt::debug!("{},{},", loop_iterations, cyphal_recv_time);
+        loop_iterations = loop_iterations + 1;
         
         if let Some(status) = comms_handler.drivebase.steppers.health() {
             node.set_health(Health {
@@ -349,7 +350,6 @@ fn main() -> ! {
         }
 
         syst.clear_current();
-        syst.enable_counter();
 
         if ENABLE_TELEM
             && node
@@ -405,7 +405,7 @@ fn main() -> ! {
             .unwrap();
         }
 
-        let cyphal_send_time = syst.get_current_time();
+        let cyphal_send_time = SYST::get_current();
         syst.disable_counter();
 
         defmt::debug!("{}\n", cyphal_send_time);

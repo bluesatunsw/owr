@@ -565,6 +565,7 @@ dependencies = [
  "cortex-m",
  "cortex-m-rt",
  "cortex-m-semihosting",
+ "defmt",
  "defmt-rtt",
  "embedded-alloc",
  "embedded-io",

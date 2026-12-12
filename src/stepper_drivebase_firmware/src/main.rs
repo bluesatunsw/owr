@@ -52,6 +52,8 @@ use canadensis_data_types::uavcan::node::execute_command_1_3::{
 
 use crate::drivebase::Drivebase;
 
+use defmt_rtt as _;
+
 extern crate alloc;
 
 mod as_registers;
@@ -115,6 +117,10 @@ fn initialise_allocator() {
 #[entry]
 fn main() -> ! {
     initialise_allocator();
+
+    let cp = stm32g4::stm32g474::CorePeripherals::take().unwrap();
+    let mut syst = cp.SYST;
+    syst.set_reload(0x00ffffff);
 
     let dp = Peripherals::take().unwrap();
     let pwr = dp
@@ -310,9 +316,20 @@ fn main() -> ! {
     let mut tim_argb = node.clock().now_const();
     let mut argb_phase = false;
 
+    let mut loop_iterations: u32 = 0;
+
     loop {
+        // Profiling cyphal
+        syst.clear_current();
+        syst.enable_counter();
+
         node.receive(&mut comms_handler).unwrap();
 
+        let cyhal_recv_time = syst.get_current();
+        syst.disable_counter();
+
+        defmt::debug!("{},{},", loop_iterations++, cyphal_recv_time);
+        
         if let Some(status) = comms_handler.drivebase.steppers.health() {
             node.set_health(Health {
                 value: Health::ADVISORY,
@@ -330,6 +347,9 @@ fn main() -> ! {
         {
             node.run_per_second_tasks().unwrap();
         }
+
+        syst.clear_current();
+        syst.enable_counter();
 
         if ENABLE_TELEM
             && node
@@ -384,6 +404,11 @@ fn main() -> ! {
             )
             .unwrap();
         }
+
+        let cyphal_send_time = syst.get_current_time();
+        syst.disable_counter();
+
+        defmt::debug!("{}\n", cyphal_send_time);
 
         // blink the ARGB LEDs
         if node

@@ -16,6 +16,7 @@ heapless = "0.9.1"
 embedded-alloc = "0.6.0"
 embedded-io = "0.6.1"
 bitfield-struct = "0.12.1"
+defmt-rtt = "1.3.1"
 
 # This Bluesat-custom HAL repo has extra UART and QSPI functionality. We would
 # like to clean this up and create a PR to add these to actual G4 HAL library, but this

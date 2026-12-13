@@ -7049,6 +7049,18 @@
 		)
 		(uuid "2e3ede86-3060-4a80-91de-67b785af184e")
 	)
+	(text "Channel 1 and 2"
+		(exclude_from_sim no)
+		(at 57.404 109.474 90)
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.254)
+			)
+			(justify right top)
+		)
+		(uuid "31b917a3-7816-4ebd-85f2-fa2ff6311d45")
+	)
 	(text "STM32 Symbol generated via STM32CubeMX 6.14.1"
 		(exclude_from_sim no)
 		(at 279.654 139.954 90)
@@ -7072,7 +7084,7 @@
 		)
 		(uuid "46546eb7-2498-4d1e-810b-dba6d1f4b9a9")
 	)
-	(text "Channel 2"
+	(text "Board Status"
 		(exclude_from_sim no)
 		(at 79.756 186.436 0)
 		(effects
@@ -7129,7 +7141,7 @@
 		)
 		(uuid "5a024e71-067d-4941-bdba-6a2624864c7f")
 	)
-	(text "Channel 1"
+	(text "Channel 3"
 		(exclude_from_sim no)
 		(at 64.516 186.436 0)
 		(effects
@@ -7210,7 +7222,7 @@
 		)
 		(uuid "9152b7aa-0c7c-485e-84f0-3506e857ff35")
 	)
-	(text "Channel 4"
+	(text "Channel 2"
 		(exclude_from_sim no)
 		(at 34.036 186.436 0)
 		(effects
@@ -7223,7 +7235,7 @@
 		)
 		(uuid "9a788e66-dec0-40df-85e8-d8b4c5c3a7a7")
 	)
-	(text "Board Status"
+	(text "Channel 1"
 		(exclude_from_sim no)
 		(at 110.236 186.436 0)
 		(effects
@@ -7235,6 +7247,18 @@
 			(justify left)
 		)
 		(uuid "c50998c6-3e13-457e-a140-76961b7b4dc8")
+	)
+	(text "Channel 3 and 4"
+		(exclude_from_sim no)
+		(at 34.544 109.474 90)
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.254)
+			)
+			(justify right top)
+		)
+		(uuid "c7f2a017-7c02-4936-8a65-563d96f1db31")
 	)
 	(text "STM32 Power"
 		(exclude_from_sim no)
@@ -7327,7 +7351,7 @@
 		)
 		(uuid "f3bc4447-0549-4fbe-9447-8fb7b1daf4ef")
 	)
-	(text "Channel 3"
+	(text "Channel 4"
 		(exclude_from_sim no)
 		(at 49.276 186.436 0)
 		(effects

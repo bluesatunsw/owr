@@ -9,8 +9,6 @@ compile_commands.json
 target/
 
 # KiCad
-fp-lib-table
-sym-lib-table
 *.bak
 *.lck
 *.kicad_prl

@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -211,7 +214,7 @@
       ],
       "track_widths": [
         0.0,
-        0.2,
+        0.15,
         0.3,
         0.8,
         1.25,
@@ -247,6 +250,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.45,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -625,8 +632,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "VBUS",
@@ -799,7 +806,7 @@
         "uuid": "638e80bf-8cd8-4d8e-8f43-50b03db04f94"
       }
     ],
-    "used_designators": "#FLG1-2,J2,J4,R9-16,#PWR19-26,#PWR28-30,#PWR34,#PWR46,D2-3,L3,C20-28,U2",
+    "used_designators": "#FLG1-2,#PWR19-26,#PWR28-30,#PWR34,#PWR46,C20-28,D2-3,H1-2,J2,J4,L3,R9-16,U2",
     "variants": []
   },
   "sheets": [

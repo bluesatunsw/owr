@@ -19,5 +19,6 @@
 
 
     <!--<xacro:include filename="cameras/depth_cams.xacro" /> -->
+    <xacro:include filename="digger/digger_big.xacro" />
 
 </robot>

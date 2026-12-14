@@ -1,0 +1,171 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" >
+
+    <!-- TURRET BASE LINK -->
+
+    <joint name="turret_base_link" type="continuous">
+        <parent link="chassis"/>
+        <child link="turret_base"/>
+        <origin xyz="${0.4362-chassis_length/2} 0 ${chassis_height/2 + 0.00125}"/>
+        <axis xyz="0 0 1"/>
+        <limit effort="0" velocity="0"/>
+    </joint>
+
+    <link name="turret_base">
+        <visual>
+            <origin xyz="0 0 ${0.1422/2}"/>
+            <geometry>
+                <cylinder radius="0.133" length="0.1422"/>
+            </geometry>
+            <material name="blue"/>
+        </visual>
+    </link>
+
+    <gazebo reference="turret_base">
+        <material>Gazebo/Blue</material>
+    </gazebo>
+
+    <!-- SHOULDER LINK -->
+
+    <joint name="shoulder_link" type="revolute">
+        <parent link="turret_base"/>
+        <child link="shoulder"/>
+        <origin xyz="0.05 0.012 0.11625"/>
+        <axis xyz="0 1 0"/>
+        <limit lower="${-pi}" upper="${pi}" effort="0" velocity="0"/>
+    </joint>
+
+    <link name="shoulder">
+        <visual>
+            <origin xyz="0 0 ${0.515/2}"/>
+            <geometry>
+                <box size="0.048 0.048 0.586"/>
+            </geometry>
+            <material name="orange"/>
+        </visual>
+    </link>
+
+    <gazebo reference="shoulder">
+        <material>Gazebo/Orange</material>
+    </gazebo>
+
+    <!-- ELBOW LINK -->
+
+    <joint name="elbow_link" type="revolute">
+        <parent link="shoulder"/>
+        <child link="elbow"/>
+        <origin xyz="0 ${-0.024*3} 0.515"/>
+        <axis xyz="0 1 0"/>
+        <limit lower="${-2*pi}" upper="${2*pi}" effort="0" velocity="0"/>
+    </joint>
+
+    <link name="elbow">
+        <visual>
+            <origin xyz="0 0 ${0.38/2}"/>
+            <geometry>
+                <box size="0.048 0.048 0.439"/>
+            </geometry>
+            <material name="orange"/>
+        </visual>
+    </link>
+
+    <gazebo reference="elbow">
+        <material>Gazebo/Orange</material>
+    </gazebo>
+
+    <!-- END EFFECTOR LINK -->
+
+    <joint name="end_effector_link" type="revolute">  
+        <parent link="elbow"/>
+        <child link="end_effector"/>
+        <origin xyz="0 ${-(0.024+0.013+0.035)} 0.380"/>
+        <axis xyz="0 1 0"/>
+        <limit lower="${-2*pi}" upper="${2*pi}" effort="0" velocity="0"/>
+    </joint>
+
+    <link name="end_effector">
+        <visual>
+            <origin xyz="0 0 0.0323"/>
+            <geometry>
+                <box size="0.05 0.07 0.1394"/>
+            </geometry>
+            <material name="blue"/>
+        </visual>
+    </link>
+
+    <gazebo reference="end_effector">
+        <material>Gazebo/Blue</material>
+    </gazebo>
+
+    <!-- CLAW 1 LINK -->
+
+    <joint name="claw_link_1" type="prismatic">
+        <parent link="end_effector"/>
+        <child link="claw_1"/>
+        <origin xyz="0 0.035 ${0.1071+0.04}"/>
+        <axis xyz="0 1 0"/>
+        <limit lower="${-0.035/2}" upper="0" velocity="0" effort="0"/>
+    </joint>
+
+    <link name="claw_1">
+        <visual>
+            <origin xyz="0 -0.01 0"/>
+            <geometry>
+                <box size="0.057 0.02 0.08"/>
+            </geometry>
+            <material name="blue"/>
+        </visual>
+    </link>
+
+    <gazebo reference="claw_1">
+        <material>Gazebo/Blue</material>
+    </gazebo>
+
+    <!-- CLAW 2 LINK -->
+
+    <joint name="claw_link_2" type="prismatic">
+        <parent link="end_effector"/>
+        <child link="claw_2"/>
+        <origin xyz="0 -0.035 ${0.1071+0.04}"/>
+        <axis xyz="0 1 0"/>
+        <limit lower="0" upper="${0.035/2}" velocity="0" effort="0"/>
+        <mimic joint="claw_link_1" multiplier="-1.0" offset="0.0"/> 
+    </joint>
+
+    <link name="claw_2">
+        <visual>
+            <origin xyz="0 0.01 0"/>
+            <geometry>
+                <box size="0.057 0.02 0.08"/>
+            </geometry>
+            <material name="blue"/>
+        </visual>
+    </link>
+
+    <gazebo reference="claw_2">
+        <material>Gazebo/Blue</material>
+    </gazebo>
+    
+    <!-- KEYBOARD CLICKER -->
+
+    <joint type="fixed">
+        <parent link="claw_2"/>
+        <child link="keyboard_clicker"/>
+        <origin xyz="0 0 ${0.04 + 0.0035/2}"/>
+    </joint>
+
+    <link name="keyboard_clicker">
+        <visual>
+        <origin xyz="0 0 0"/>
+        <geometry>
+            <box size="0.012 0.012 0.0035"/>
+        </geometry>
+        <material name="orange"/>
+        </visual>
+    </link>
+
+    <gazebo reference="keyboard_clicker">
+    <material>Gazebo/Blue</material>
+    </gazebo>
+
+</robot>

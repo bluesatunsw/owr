@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" >
+    <xacro:property name="bucket_base_depth" value = "0.025"/>
+    <xacro:property name="bucket_base_width" value = "0.242"/>
+    <xacro:property name="bucket_base_height" value = "0.875"/>
+    <xacro:property name="linkage_length" value="0.4"/>
+    <xacro:property name="bucket_depth" value = "0.258153"/>
+    <xacro:property name="bucket_width" value = "0.716806"/>
+    <xacro:property name="bucket_height" value = "0.252153"/>
+    <xacro:property name="bucket_x_offset" value="0.0475"/>
+    <xacro:property name="bucket_z_offset" value="0.033795"/>
+
+    <!-- BUCKET BASE LINK -->
+
+    <joint name="bucket_base_joint" type="fixed">
+        <parent link = "chassis"/>
+        <child link="bucket_base"/>
+        <origin xyz="${chassis_length/2 - 0.0125} 0 ${-(0.2137 - chassis_height/2)}"/>
+    </joint>
+
+    <link name="bucket_base">
+        <visual>
+            <origin xyz="${chassis_length/2} 0 0"/>
+            <geometry>
+                <box size="${bucket_base_depth + 0.065} ${bucket_base_width} ${bucket_base_depth}"/>
+            </geometry>
+            <material name="blue"/>
+        </visual>
+    </link>
+
+    <gazebo reference="bucket_base">
+        <material>Gazebo/Blue</material>
+    </gazebo>
+
+    <!-- BUCKET LINKAGE LINK -->
+    <!-- TODO: Fix limits, values are currently arbitrary-->
+    <joint name="bucket_linkage_joint" type="revolute">
+        <parent link = "bucket_base"/>
+        <child link="bucket_linkage"/>
+        <origin xyz="0 0 0"/>
+        <axis xyz="0 1 0"/>
+        <limit lower="${-pi/2}" upper="${pi/2}" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="bucket_linkage">
+        <visual>
+            <origin xyz="${linkage_length/2 - 0.0125} 0 0"/>
+            <geometry>
+                <box size="${linkage_length} ${bucket_base_width} ${bucket_base_depth}"/>
+            </geometry>
+            <material name="orange"/>
+        </visual>
+    </link>
+
+    <gazebo reference="bucket_linkage">
+        <material>Gazebo/Orange</material>
+    </gazebo>
+
+    <!-- BUCKET LINK -->
+    <!-- TODO: Fix limits, values are currently arbitrary-->
+    <joint name="bucket_joint" type="revolute">
+        <parent link="bucket_linkage"/>
+        <child link="bucket"/>
+        <origin xyz="${linkage_length-0.0125*2} 0 0"/>
+        <axis xyz="0 1 0"/>
+        <limit lower="${-pi/2}" upper="${pi/2}" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="bucket">
+        <visual>
+            <origin xyz="${bucket_x_offset + bucket_depth/2} 0 ${bucket_height/2 - bucket_z_offset}"/>
+            <geometry>
+                <box size="${bucket_depth} ${bucket_width} ${bucket_height}"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+        <xacro:inertial_box mass="15" x="${bucket_depth}" y="${bucket_width}" z="${bucket_height}">
+            <origin xyz="${bucket_x_offset + bucket_depth/2} 0 ${bucket_height/2 - bucket_z_offset}" rpy="0 0 0"/>
+        </xacro:inertial_box>
+    </link>
+
+    <gazebo reference="bucket">
+        <material>Gazebo/Black</material>
+    </gazebo>
+
+</robot>

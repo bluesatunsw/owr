@@ -13157,7 +13157,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "besc:bluesatM2.5"
+		(property "Footprint" "Bluesat:M2.5_Internal"
 			(at 160.02 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -13723,7 +13723,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "besc:bluesatM2.5"
+		(property "Footprint" "Bluesat:M2.5_Internal"
 			(at 160.02 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -16371,7 +16371,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "besc:bluesatM2.5"
+		(property "Footprint" "Bluesat:M2.5_Internal"
 			(at 160.02 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -17415,7 +17415,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "besc:bluesatM2.5"
+		(property "Footprint" "Bluesat:M2.5_Internal"
 			(at 160.02 185.42 0)
 			(hide yes)
 			(show_name no)

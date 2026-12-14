@@ -137,7 +137,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -1043,7 +1042,7 @@
 			)
 		)
 	)
-	(footprint "besc:bluesatM2.5"
+	(footprint "Bluesat:M2.5_Internal"
 		(layer "F.Cu")
 		(uuid "5d270be8-0b95-445f-be9b-9786ff35b534")
 		(at 58.5 40)
@@ -1064,7 +1063,6 @@
 			(at 0 1 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "121c55bd-278b-463f-9d53-3eff349b77b9")
 			(effects
 				(font
@@ -1113,10 +1111,10 @@
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
-			(end -3 0)
+			(end 3 0)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
 			(fill no)
 			(layer "B.CrtYd")
@@ -1124,10 +1122,10 @@
 		)
 		(fp_circle
 			(center 0 0)
-			(end -4 0)
+			(end 3.75 0)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
 			(fill no)
 			(layer "F.CrtYd")
@@ -2591,7 +2589,7 @@
 			)
 		)
 	)
-	(footprint "besc:bluesatM2.5"
+	(footprint "Bluesat:M2.5_Internal"
 		(layer "F.Cu")
 		(uuid "c262f354-d911-401f-8b14-4166f8487dd1")
 		(at 58.5 105)
@@ -2612,7 +2610,6 @@
 			(at 0 1 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "652c989d-7839-41b3-a197-7d673fba88d5")
 			(effects
 				(font
@@ -2661,10 +2658,10 @@
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
-			(end -3 0)
+			(end 3 0)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
 			(fill no)
 			(layer "B.CrtYd")
@@ -2672,10 +2669,10 @@
 		)
 		(fp_circle
 			(center 0 0)
-			(end -4 0)
+			(end 3.75 0)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
 			(fill no)
 			(layer "F.CrtYd")
@@ -3642,7 +3639,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "besc:bluesatM2.5"
+	(footprint "Bluesat:M2.5_Internal"
 		(layer "F.Cu")
 		(uuid "e6d01408-b02b-4596-979f-bbe719a03451")
 		(at 72.5 40)
@@ -3663,7 +3660,6 @@
 			(at 0 1 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "2c2ae654-c6c0-4be1-85f6-55b99897bb29")
 			(effects
 				(font
@@ -3712,10 +3708,10 @@
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
-			(end -3 0)
+			(end 3 0)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
 			(fill no)
 			(layer "B.CrtYd")
@@ -3723,10 +3719,10 @@
 		)
 		(fp_circle
 			(center 0 0)
-			(end -4 0)
+			(end 3.75 0)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
 			(fill no)
 			(layer "F.CrtYd")
@@ -4862,7 +4858,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "besc:bluesatM2.5"
+	(footprint "Bluesat:M2.5_Internal"
 		(layer "F.Cu")
 		(uuid "fe77d642-b5cc-4065-ace4-9c97ae6dea36")
 		(at 88.5 105)
@@ -4883,7 +4879,6 @@
 			(at 0 1 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "de3567ec-751d-4f34-b89e-38bf898a5bdc")
 			(effects
 				(font
@@ -4932,10 +4927,10 @@
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
-			(end -3 0)
+			(end 3 0)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
 			(fill no)
 			(layer "B.CrtYd")
@@ -4943,10 +4938,10 @@
 		)
 		(fp_circle
 			(center 0 0)
-			(end -4 0)
+			(end 3.75 0)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
 			(fill no)
 			(layer "F.CrtYd")
@@ -66654,7 +66649,7 @@
 				(xy 57.249532 86.066163) (xy 57.241536 86.085469) (xy 57.235463 86.100132) (xy 57.235461 86.100136)
 				(xy 57.23546 86.100137) (xy 57.227 86.120558) (xy 57.227 91.70444) (xy 57.239703 91.735108) (xy 57.239705 91.735112)
 				(xy 57.249533 91.758837) (xy 58.706377 93.215681) (xy 60.141165 94.650469) (xy 60.195561 94.673)
-				(xy 62.044505 94.673) (xy 62.053315 94.675586) (xy 62.062407 94.674299) (xy 62.079437 94.678021)
+				(xy 60.254439 94.673) (xy 62.044505 94.673) (xy 62.053315 94.675586) (xy 62.062407 94.674299) (xy 62.079437 94.678021)
 				(xy 62.104681 94.685434) (xy 62.157427 94.71673) (xy 65.749532 98.308835) (xy 65.791165 98.350468)
 				(xy 65.806013 98.356618) (xy 65.836365 98.374628) (xy 65.842923 98.379913) (xy 65.843374 98.380277)
 				(xy 65.883217 98.437673) (xy 65.885705 98.507499) (xy 65.850047 98.567584) (xy 65.794081 98.597497)
@@ -66724,7 +66719,7 @@
 				(xy 57.9095 91.18694) (xy 57.929436 91.235069) (xy 57.929439 91.235076) (xy 57.932033 91.241337)
 				(xy 59.072844 92.382147) (xy 60.174532 93.483835) (xy 60.216165 93.525468) (xy 60.270561 93.548)
 				(xy 61.819505 93.548) (xy 61.854437 93.553021) (xy 61.879681 93.560434) (xy 61.932426 93.591729)
-				(xy 65.258665 96.917969) (xy 65.313061 96.9405) (xy 71.011984 96.9405) (xy 71.046916 96.945521)
+				(xy 65.258665 96.917969) (xy 65.313061 96.9405) (xy 65.371939 96.9405) (xy 71.011984 96.9405) (xy 71.046916 96.945521)
 				(xy 71.060235 96.949432) (xy 71.119013 96.987206) (xy 71.148039 97.050761) (xy 71.148044 97.050799)
 				(xy 71.148275 97.052409) (xy 71.142715 97.110567) (xy 71.141078 97.115298) (xy 71.131282 97.136751)
 				(xy 71.126751 97.144597) (xy 71.122527 97.160359) (xy 71.122527 97.160367) (xy 71.10457 97.227384)

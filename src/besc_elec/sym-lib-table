@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "besc") (type "KiCad") (uri "${KIPRJMOD}/lib") (options "") (descr ""))
+	(lib (name "bluesat") (type "KiCad") (uri "${KIPRJMOD}/../elec_common") (options "") (descr ""))
+)

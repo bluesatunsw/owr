@@ -1,0 +1,19 @@
+(version 1)
+
+(rule "Component edge clearance"
+  (constraint edge_clearance (min 2mm))
+  (condition "A.Type == 'Pad'"))
+
+(rule "Solid 0805 and up"
+  (constraint zone_connection solid)
+  (condition "A.memberOfFootprint('*:*_0805_*') || A.memberOfFootprint('*:*_1206_*') || A.memberOfFootprint('*:*_1210_*') || A.memberOfFootprint('*:*_2512_*') || A.memberOfFootprint('*:CP_Elec*')"))
+
+(rule "Mounting hole keepout front"
+  (layer "F.Cu")
+  (constraint hole_clearance (min 2.65mm))
+  (condition "A.memberOfFootprint('H*')"))
+
+(rule "Mounting hole keepout back"
+  (layer "B.Cu")
+  (constraint hole_clearance (min 1.65mm))
+  (condition "A.memberOfFootprint('H*')"))

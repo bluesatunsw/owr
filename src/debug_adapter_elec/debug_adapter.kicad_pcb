@@ -1785,6 +1785,17 @@
 		)
 	)
 	(gr_rect
+		(start 145.5 98.5)
+		(end 147.5 108.5)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "979fe0aa-6f02-48a5-b37a-89235b88b5e9")
+	)
+	(gr_rect
 		(start 136.335 96.02)
 		(end 159.895 110.02)
 		(stroke

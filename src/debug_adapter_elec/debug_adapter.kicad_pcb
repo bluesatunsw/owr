@@ -1785,8 +1785,8 @@
 		)
 	)
 	(gr_rect
-		(start 145.5 98.5)
-		(end 147.5 108.5)
+		(start 144.5 98.5)
+		(end 146.5 108.5)
 		(stroke
 			(width 0)
 			(type solid)
@@ -1823,18 +1823,6 @@
 		(at 144.25 109.5 0)
 		(layer "F.SilkS")
 		(uuid "ba016593-10c3-455a-9e48-b41f313e5751")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.06)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "R1P0"
-		(at 145 108.5 90)
-		(layer "F.SilkS")
-		(uuid "cacf9712-8516-4f09-b918-9c9ad8d95d68")
 		(effects
 			(font
 				(size 0.6 0.6)

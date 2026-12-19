@@ -259,7 +259,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "3p0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -488,6 +488,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -668,7 +669,7 @@
         "uuid": "8e842b54-1c3a-457f-8722-16d187e170b7"
       }
     ],
-    "used_designators": "SWDIO1,J1-3,SWCLK1,TP1-6,GND1,NRST1,SWO1",
+    "used_designators": "GND1,J1-3,NRST1,SWCLK1,SWDIO1,SWO1,TP1-6",
     "variants": []
   },
   "sheets": [
